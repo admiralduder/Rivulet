@@ -127,7 +127,7 @@ final class WatchTogetherSession: ObservableObject {
     nonisolated static func cleanName(_ name: String) -> String {
         let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
             .filter { !$0.isNewline && $0.unicodeScalars.allSatisfy { !CharacterSet.controlCharacters.contains($0) } }
-        return trimmed.isEmpty ? "Rivulet" : String(trimmed.prefix(32))
+        return trimmed.isEmpty ? "Streamr" : String(trimmed.prefix(32))
     }
 
     // MARK: - Hosting

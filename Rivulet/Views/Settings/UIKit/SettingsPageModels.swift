@@ -1795,13 +1795,13 @@ enum SettingsContent {
                         guard await TipJar.purchase(product) else { return }
                         vc.present(ConfirmationPopupViewController(
                             title: String(localized: "Thank You"),
-                            message: String(localized: "Your tip helps keep Rivulet going."),
+                            message: String(localized: "Your tip helps keep Streamr going."),
                             confirmTitle: String(localized: "OK"), cancelTitle: nil, onConfirm: {}), animated: true)
                     }
                 }
             }
             let header = TileMenuHeader(title: String(localized: "Leave a Tip"),
-                                        summary: String(localized: "Rivulet is free and open source. A tip helps keep it going."))
+                                        summary: String(localized: "Streamr is free and open source. A tip helps keep it going."))
             vc.present(TileMenuPopupViewController(sections: [tips], header: header), animated: false)
         }
     }

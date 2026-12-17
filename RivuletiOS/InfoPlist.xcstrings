@@ -7,37 +7,37 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet stellt eine Verbindung zu deinen Plex-Servern und Live-TV-Quellen in deinem lokalen Netzwerk her, um deine Medien wiederzugeben."
+            "value" : "Streamr stellt eine Verbindung zu deinen Plex-Servern und Live-TV-Quellen in deinem lokalen Netzwerk her, um deine Medien wiederzugeben."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet connects to your Plex servers and Live TV sources on your local network to play your media."
+            "value" : "Streamr connects to your Plex servers and Live TV sources on your local network to play your media."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Rivulet συνδέεται με τους διακομιστές Plex και τις πηγές ζωντανής τηλεόρασης στο τοπικό σας δίκτυο για να αναπαράγει το περιεχόμενό σας."
+            "value" : "Το Streamr συνδέεται με τους διακομιστές Plex και τις πηγές ζωντανής τηλεόρασης στο τοπικό σας δίκτυο για να αναπαράγει το περιεχόμενό σας."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet se connecte aux serveurs multimédias de votre réseau local, comme votre serveur Plex, pour diffuser votre bibliothèque."
+            "value" : "Streamr se connecte aux serveurs multimédias de votre réseau local, comme votre serveur Plex, pour diffuser votre bibliothèque."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 会连接到本地网络中的 Plex 服务器和电视直播来源，以播放你的媒体。"
+            "value" : "Streamr 会连接到本地网络中的 Plex 服务器和电视直播来源，以播放你的媒体。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 會連接到本地網路中的 Plex 伺服器和電視直播來源，以播放你的媒體。"
+            "value" : "Streamr 會連接到本地網路中的 Plex 伺服器和電視直播來源，以播放你的媒體。"
           }
         }
       }

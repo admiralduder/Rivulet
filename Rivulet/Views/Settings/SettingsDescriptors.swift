@@ -62,7 +62,7 @@ enum SettingsDescriptorStore {
         // MARK: Root Categories
         "cat_appearance": SettingDescriptor(
             icon: "paintbrush.fill",
-            description: "Customize how Rivulet looks: the sidebar, Top Shelf, hero banners, Home and library rows, and ratings."
+            description: "Customize how Streamr looks: the sidebar, Top Shelf, hero banners, Home and library rows, and ratings."
         ),
         "cat_playback": SettingDescriptor(
             icon: "play.fill",
@@ -102,7 +102,7 @@ enum SettingsDescriptorStore {
         ),
         "cat_about": SettingDescriptor(
             icon: "info.circle.fill",
-            description: "App version, changelog, and other information about Rivulet."
+            description: "App version, changelog, and other information about Streamr."
         ),
 
         // MARK: Appearance
@@ -128,7 +128,7 @@ enum SettingsDescriptorStore {
         ),
         "appIcon": SettingDescriptor(
             icon: "app.badge",
-            description: "Choose the Rivulet icon on the Apple TV Home Screen."
+            description: "Choose the Streamr icon on the Apple TV Home Screen."
         ),
 
         "homeRows": SettingDescriptor(
@@ -346,7 +346,7 @@ enum SettingsDescriptorStore {
         // MARK: Storage
         "cache": SettingDescriptor(
             icon: "internaldrive",
-            description: "See how much Rivulet has cached, and clear it."
+            description: "See how much Streamr has cached, and clear it."
         ),
         "iCloudSync": SettingDescriptor(
             icon: "icloud",
@@ -404,7 +404,7 @@ enum SettingsDescriptorStore {
         ),
         "signOut": SettingDescriptor(
             icon: "rectangle.portrait.and.arrow.right",
-            description: "Sign out of your Plex account. Every Plex server on it leaves Rivulet until you sign in again."
+            description: "Sign out of your Plex account. Every Plex server on it leaves Streamr until you sign in again."
         ),
         "jellyfinServer": SettingDescriptor(
             icon: "server.rack",
@@ -420,7 +420,7 @@ enum SettingsDescriptorStore {
         ),
         "jellyfinPassword": SettingDescriptor(
             icon: "key",
-            description: "Used once, to sign in. Rivulet keeps the access token Jellyfin returns, not the password."
+            description: "Used once, to sign in. Streamr keeps the access token Jellyfin returns, not the password."
         ),
         "jellyfinSignIn": SettingDescriptor(
             icon: "link",
@@ -428,7 +428,7 @@ enum SettingsDescriptorStore {
         ),
         "jellyfinQuickConnect": SettingDescriptor(
             icon: "qrcode",
-            description: "Sign in without typing a password: Rivulet shows a code to approve from a device already signed in to Jellyfin. Quick Connect has to be on in the server's dashboard."
+            description: "Sign in without typing a password: Streamr shows a code to approve from a device already signed in to Jellyfin. Quick Connect has to be on in the server's dashboard."
         ),
         "jellyfinRefresh": SettingDescriptor(
             icon: "arrow.clockwise",
@@ -460,7 +460,7 @@ enum SettingsDescriptorStore {
         ),
         "embyPassword": SettingDescriptor(
             icon: "key",
-            description: "Used once, to sign in. Rivulet keeps the access token \(embyName) returns, not the password. Leave it empty if your user has none."
+            description: "Used once, to sign in. Streamr keeps the access token \(embyName) returns, not the password. Leave it empty if your user has none."
         ),
         "embySignIn": SettingDescriptor(
             icon: "link",
@@ -476,7 +476,7 @@ enum SettingsDescriptorStore {
         ),
         "serverUserRemoveRow": SettingDescriptor(
             icon: "person.crop.circle.badge.minus",
-            description: "Remove this user from Rivulet. The user stays on the server."
+            description: "Remove this user from Streamr. The user stays on the server."
         ),
         "embyAddUser": SettingDescriptor(
             icon: "person.badge.plus",
@@ -484,7 +484,7 @@ enum SettingsDescriptorStore {
         ),
         "embyRemoveUser": SettingDescriptor(
             icon: "person.crop.circle.badge.minus",
-            description: "Remove a user you added from Rivulet."
+            description: "Remove a user you added from Streamr."
         ),
         "jellyfinAddUser": SettingDescriptor(
             icon: "person.badge.plus",
@@ -492,7 +492,7 @@ enum SettingsDescriptorStore {
         ),
         "jellyfinRemoveUser": SettingDescriptor(
             icon: "person.crop.circle.badge.minus",
-            description: "Remove a user you added from Rivulet."
+            description: "Remove a user you added from Streamr."
         ),
         "embySignOut": SettingDescriptor(
             icon: "rectangle.portrait.and.arrow.right",
@@ -504,7 +504,7 @@ enum SettingsDescriptorStore {
         ),
         "profilePickerOnLaunch": SettingDescriptor(
             icon: "person.2.circle",
-            description: "Asks who is watching when you open Rivulet after being away: on the Home Screen, in another app or on the screensaver. Instant asks every time."
+            description: "Asks who is watching when you open Streamr after being away: on the Home Screen, in another app or on the screensaver. Instant asks every time."
         ),
         HouseholdDefaults.matchKey: SettingDescriptor(
             icon: "person.2.badge.gearshape",
@@ -512,7 +512,7 @@ enum SettingsDescriptorStore {
         ),
         "liveTVSources": SettingDescriptor(
             icon: "tv.and.mediabox",
-            description: "Add your own Live TV sources: your Plex server's Live TV or an IPTV playlist from your provider. Rivulet provides no channels of its own."
+            description: "Add your own Live TV sources: your Plex server's Live TV or an IPTV playlist from your provider. Streamr provides no channels of its own."
         ),
         "plexLiveTVSource": SettingDescriptor(
             icon: "play.rectangle.fill",
@@ -544,7 +544,7 @@ enum SettingsDescriptorStore {
         ),
         "addXtream": SettingDescriptor(
             icon: "person.badge.key",
-            description: "Sign in with the server, username and password from your IPTV provider (an Xtream Codes login). Rivulet loads the channels and guide."
+            description: "Sign in with the server, username and password from your IPTV provider (an Xtream Codes login). Streamr loads the channels and guide."
         ),
         "xtreamServerField": SettingDescriptor(
             icon: "globe",
@@ -556,19 +556,19 @@ enum SettingsDescriptorStore {
         ),
         "xtreamPasswordField": SettingDescriptor(
             icon: "key",
-            description: "The password your provider gave you. Rivulet keeps it in the Keychain."
+            description: "The password your provider gave you. Streamr keeps it in the Keychain."
         ),
         "addDispatcharr": SettingDescriptor(
             icon: "antenna.radiowaves.left.and.right",
-            description: "Your Dispatcharr server. Rivulet loads its channels and guide, and records through it if you sign in."
+            description: "Your Dispatcharr server. Streamr loads its channels and guide, and records through it if you sign in."
         ),
         "addTvheadend": SettingDescriptor(
             icon: "tv",
-            description: "Your Tvheadend server. Rivulet loads its channels and guide, and records through it if you sign in."
+            description: "Your Tvheadend server. Streamr loads its channels and guide, and records through it if you sign in."
         ),
         "addThreadfin": SettingDescriptor(
             icon: "server.rack",
-            description: "Your Threadfin server. Rivulet loads its playlist and guide from the address."
+            description: "Your Threadfin server. Streamr loads its playlist and guide from the address."
         ),
         "tvhServerField": SettingDescriptor(
             icon: "globe",
@@ -580,7 +580,7 @@ enum SettingsDescriptorStore {
         ),
         "tvhPasswordField": SettingDescriptor(
             icon: "key",
-            description: "That user's password. Rivulet keeps it in the Keychain."
+            description: "That user's password. Streamr keeps it in the Keychain."
         ),
         "threadfinServerField": SettingDescriptor(
             icon: "globe",
@@ -588,7 +588,7 @@ enum SettingsDescriptorStore {
         ),
         "addPlaylistURL": SettingDescriptor(
             icon: "list.bullet.rectangle",
-            description: "An M3U playlist link from an IPTV provider you subscribe to, with an optional guide link. Rivulet supplies no channels of its own."
+            description: "An M3U playlist link from an IPTV provider you subscribe to, with an optional guide link. Streamr supplies no channels of its own."
         ),
         "serverURL": SettingDescriptor(
             icon: "globe",
@@ -604,7 +604,7 @@ enum SettingsDescriptorStore {
         ),
         "passwordField": SettingDescriptor(
             icon: "key",
-            description: "Used once, to fetch your Dispatcharr API key. Rivulet keeps the key, not the password."
+            description: "Used once, to fetch your Dispatcharr API key. Streamr keeps the key, not the password."
         ),
         "channelProfileField": SettingDescriptor(
             icon: "line.3.horizontal.decrease.circle",
@@ -620,25 +620,25 @@ enum SettingsDescriptorStore {
         ),
         "addSourceConfirm": SettingDescriptor(
             icon: "plus.circle.fill",
-            description: "Checks the connection and adds the source if it works. If it does not, Rivulet tells you why."
+            description: "Checks the connection and adds the source if it works. If it does not, Streamr tells you why."
         ),
 
         // MARK: About
         "changelog": SettingDescriptor(
             icon: "list.bullet.rectangle",
-            description: "Release notes for every version of Rivulet."
+            description: "Release notes for every version of Streamr."
         ),
         "yearInReview": SettingDescriptor(
             icon: "sparkles",
-            description: "Your year on Rivulet: what you watched most, your biggest day and when you watch."
+            description: "Your year on Streamr: what you watched most, your biggest day and when you watch."
         ),
         "licensesLegal": SettingDescriptor(
             icon: "doc.text.fill",
-            description: "Rivulet's license and the open-source software it uses, including FFmpeg (LGPL), libdovi, and Sentry."
+            description: "Streamr's license and the open-source software it uses, including FFmpeg (LGPL), libdovi, and Sentry."
         ),
         "leaveTip": SettingDescriptor(
             icon: "heart.fill",
-            description: "Rivulet is free and open source. A one-time tip helps keep it going and unlocks nothing."
+            description: "Streamr is free and open source. A one-time tip helps keep it going and unlocks nothing."
         ),
         "inputDiagnostics": SettingDescriptor(
             icon: "dot.radiowaves.left.and.right",
@@ -646,12 +646,12 @@ enum SettingsDescriptorStore {
         ),
         "inputTest": SettingDescriptor(
             icon: "checklist",
-            description: "Asks you to press a few buttons and records what your remote sent, for Rivulet's diagnostics. Nothing about what you watch is included."
+            description: "Asks you to press a few buttons and records what your remote sent, for Streamr's diagnostics. Nothing about what you watch is included."
         ),
 
         "sendDiagnostics": SettingDescriptor(
             icon: "stethoscope",
-            description: "Sends a snapshot of Rivulet's setup and recent logs, and gives you a code to quote in a report. No titles, servers, addresses or passwords."
+            description: "Sends a snapshot of Streamr's setup and recent logs, and gives you a code to quote in a report. No titles, servers, addresses or passwords."
         ),
 
         // MARK: Content Filtering

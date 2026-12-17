@@ -3467,24 +3467,24 @@
         }
       }
     },
-    "Asks who is watching when you open Rivulet after being away: on the Home Screen, in another app or on the screensaver. Instant asks every time." : {
+    "Asks who is watching when you open Streamr after being away: on the Home Screen, in another app or on the screensaver. Instant asks every time." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fragt, wer zuschaut, wenn du nach einer Pause zu Rivulet zurückkehrst: vom Home-Bildschirm, aus einer anderen App oder vom Bildschirmschoner. „Sofort“ fragt jedes Mal."
+            "value" : "Fragt, wer zuschaut, wenn du nach einer Pause zu Streamr zurückkehrst: vom Home-Bildschirm, aus einer anderen App oder vom Bildschirmschoner. „Sofort“ fragt jedes Mal."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "当你离开后再打开 Rivulet（从主屏幕、其他 App 或屏幕保护程序返回）时，询问是谁在观看。“立即”表示每次都询问。"
+            "value" : "当你离开后再打开 Streamr（从主屏幕、其他 App 或屏幕保护程序返回）时，询问是谁在观看。“立即”表示每次都询问。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "當你離開後再開啟 Rivulet（從主畫面、其他 App 或螢幕保護程式返回）時，詢問是誰在觀看。「立即」表示每次都詢問。"
+            "value" : "當你離開後再開啟 Streamr（從主畫面、其他 App 或螢幕保護程式返回）時，詢問是誰在觀看。「立即」表示每次都詢問。"
           }
         }
       }
@@ -4055,36 +4055,36 @@
         }
       }
     },
-    "Add your own Live TV sources: your Plex server's Live TV or an IPTV playlist from your provider. Rivulet provides no channels of its own." : {
+    "Add your own Live TV sources: your Plex server's Live TV or an IPTV playlist from your provider. Streamr provides no channels of its own." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Füge deine eigenen Live-TV-Quellen hinzu: das Live-TV deines Plex-Servers oder eine IPTV-Playlist deines Anbieters. Rivulet stellt selbst keine Sender bereit."
+            "value" : "Füge deine eigenen Live-TV-Quellen hinzu: das Live-TV deines Plex-Servers oder eine IPTV-Playlist deines Anbieters. Streamr stellt selbst keine Sender bereit."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πρόσθεσε δικές σου πηγές ζωντανής τηλεόρασης: την τηλεόραση του Plex ή μια λίστα IPTV από τον πάροχό σου. Το Rivulet δεν παρέχει κανάλια."
+            "value" : "Πρόσθεσε δικές σου πηγές ζωντανής τηλεόρασης: την τηλεόραση του Plex ή μια λίστα IPTV από τον πάροχό σου. Το Streamr δεν παρέχει κανάλια."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajoutez vos propres sources TV en direct : celles de votre serveur Plex ou une playlist IPTV de votre fournisseur. Rivulet ne fournit aucune chaîne."
+            "value" : "Ajoutez vos propres sources TV en direct : celles de votre serveur Plex ou une playlist IPTV de votre fournisseur. Streamr ne fournit aucune chaîne."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "添加你自己的电视直播来源：Plex 服务器的电视直播，或你的服务商提供的 IPTV 播放列表。Rivulet 不提供任何频道。"
+            "value" : "添加你自己的电视直播来源：Plex 服务器的电视直播，或你的服务商提供的 IPTV 播放列表。Streamr 不提供任何频道。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新增你自己的電視直播來源：Plex 伺服器的電視直播，或你的服務供應商提供的 IPTV 播放列表。Rivulet 不提供任何頻道。"
+            "value" : "新增你自己的電視直播來源：Plex 伺服器的電視直播，或你的服務供應商提供的 IPTV 播放列表。Streamr 不提供任何頻道。"
           }
         }
       }
@@ -4463,36 +4463,36 @@
         }
       }
     },
-    "An M3U playlist link from an IPTV provider you subscribe to, with an optional guide link. Rivulet supplies no channels of its own." : {
+    "An M3U playlist link from an IPTV provider you subscribe to, with an optional guide link. Streamr supplies no channels of its own." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein M3U-Playlist-Link eines IPTV-Anbieters, den du abonniert hast, optional mit einem Programm-Link. Rivulet stellt selbst keine Sender bereit."
+            "value" : "Ein M3U-Playlist-Link eines IPTV-Anbieters, den du abonniert hast, optional mit einem Programm-Link. Streamr stellt selbst keine Sender bereit."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σύνδεσμος λίστας M3U από τον συνδρομητικό πάροχο IPTV, με προαιρετικό σύνδεσμο οδηγού. Το Rivulet δεν παρέχει δικά του κανάλια."
+            "value" : "Σύνδεσμος λίστας M3U από τον συνδρομητικό πάροχο IPTV, με προαιρετικό σύνδεσμο οδηγού. Το Streamr δεν παρέχει δικά του κανάλια."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un lien de playlist M3U d’un fournisseur IPTV auquel vous êtes abonné, avec un lien de guide en option. Rivulet ne fournit aucune chaîne."
+            "value" : "Un lien de playlist M3U d’un fournisseur IPTV auquel vous êtes abonné, avec un lien de guide en option. Streamr ne fournit aucune chaîne."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你订阅的 IPTV 服务商提供的 M3U 播放列表链接，可附带节目指南链接。Rivulet 不提供任何频道。"
+            "value" : "你订阅的 IPTV 服务商提供的 M3U 播放列表链接，可附带节目指南链接。Streamr 不提供任何频道。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你訂閱的 IPTV 服務供應商所提供的 M3U 播放列表連結，可附帶節目表連結。Rivulet 不提供任何頻道。"
+            "value" : "你訂閱的 IPTV 服務供應商所提供的 M3U 播放列表連結，可附帶節目表連結。Streamr 不提供任何頻道。"
           }
         }
       }
@@ -4531,36 +4531,36 @@
         }
       }
     },
-    "App version, changelog, and other information about Rivulet." : {
+    "App version, changelog, and other information about Streamr." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "App-Version, Änderungsprotokoll und weitere Infos über Rivulet."
+            "value" : "App-Version, Änderungsprotokoll und weitere Infos über Streamr."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έκδοση εφαρμογής, ιστορικό αλλαγών και άλλες πληροφορίες για το Rivulet."
+            "value" : "Έκδοση εφαρμογής, ιστορικό αλλαγών και άλλες πληροφορίες για το Streamr."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Version de l’app, historique des versions et autres informations sur Rivulet."
+            "value" : "Version de l’app, historique des versions et autres informations sur Streamr."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 的 App 版本、更新日志和其他信息。"
+            "value" : "Streamr 的 App 版本、更新日志和其他信息。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 的 App 版本、更新記錄和其他資訊。"
+            "value" : "Streamr 的 App 版本、更新記錄和其他資訊。"
           }
         }
       }
@@ -4701,12 +4701,12 @@
         }
       }
     },
-    "Asks you to press a few buttons and records what your remote sent, for Rivulet's diagnostics. Nothing about what you watch is included." : {
+    "Asks you to press a few buttons and records what your remote sent, for Streamr's diagnostics. Nothing about what you watch is included." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fordert dich auf, einige Tasten zu drücken, und zeichnet für die Diagnose von Rivulet auf, was deine Fernbedienung sendet. Was du schaust, ist nicht enthalten."
+            "value" : "Fordert dich auf, einige Tasten zu drücken, und zeichnet für die Diagnose von Streamr auf, was deine Fernbedienung sendet. Was du schaust, ist nicht enthalten."
           }
         },
         "el" : {
@@ -4718,19 +4718,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vous invite à appuyer sur quelques boutons et enregistre ce qu’envoie votre télécommande, pour les diagnostics de Rivulet. Rien sur ce que vous regardez n’est inclus."
+            "value" : "Vous invite à appuyer sur quelques boutons et enregistre ce qu’envoie votre télécommande, pour les diagnostics de Streamr. Rien sur ce que vous regardez n’est inclus."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请你按几个按键，并记录遥控器发出的信号，用于 Rivulet 的诊断。不包含你观看的任何内容。"
+            "value" : "请你按几个按键，并记录遥控器发出的信号，用于 Streamr 的诊断。不包含你观看的任何内容。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請你按幾個按鍵，並記錄遙控器送出的訊號，用於 Rivulet 的診斷。不包含你觀看的任何內容。"
+            "value" : "請你按幾個按鍵，並記錄遙控器送出的訊號，用於 Streamr 的診斷。不包含你觀看的任何內容。"
           }
         }
       }
@@ -6763,36 +6763,36 @@
         }
       }
     },
-    "Checks the connection and adds the source if it works. If it does not, Rivulet tells you why." : {
+    "Checks the connection and adds the source if it works. If it does not, Streamr tells you why." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Prüft die Verbindung und fügt die Quelle hinzu, wenn sie funktioniert. Wenn nicht, sagt dir Rivulet, warum."
+            "value" : "Prüft die Verbindung und fügt die Quelle hinzu, wenn sie funktioniert. Wenn nicht, sagt dir Streamr, warum."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ελέγχει τη σύνδεση και προσθέτει την πηγή αν λειτουργεί. Διαφορετικά, το Rivulet εξηγεί το πρόβλημα."
+            "value" : "Ελέγχει τη σύνδεση και προσθέτει την πηγή αν λειτουργεί. Διαφορετικά, το Streamr εξηγεί το πρόβλημα."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérifie la connexion et ajoute la source si elle fonctionne. Sinon, Rivulet vous dit pourquoi."
+            "value" : "Vérifie la connexion et ajoute la source si elle fonctionne. Sinon, Streamr vous dit pourquoi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "检查连接，若可用则添加该来源；若不可用，Rivulet 会告诉你原因。"
+            "value" : "检查连接，若可用则添加该来源；若不可用，Streamr 会告诉你原因。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "檢查連線，若可用就新增該來源；若無法使用，Rivulet 會告訴你原因。"
+            "value" : "檢查連線，若可用就新增該來源；若無法使用，Streamr 會告訴你原因。"
           }
         }
       }
@@ -6847,36 +6847,36 @@
         }
       }
     },
-    "Choose the Rivulet icon on the Apple TV Home Screen." : {
+    "Choose the Streamr icon on the Apple TV Home Screen." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle das Rivulet-Symbol auf dem Home-Bildschirm des Apple TV."
+            "value" : "Wähle das Streamr-Symbol auf dem Home-Bildschirm des Apple TV."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επίλεξε το εικονίδιο του Rivulet στην αρχική οθόνη του Apple TV."
+            "value" : "Επίλεξε το εικονίδιο του Streamr στην αρχική οθόνη του Apple TV."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez l’icône Rivulet sur l’écran d’accueil de l’Apple TV."
+            "value" : "Choisissez l’icône Streamr sur l’écran d’accueil de l’Apple TV."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择 Apple TV 主屏幕上的 Rivulet 图标。"
+            "value" : "选择 Apple TV 主屏幕上的 Streamr 图标。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選擇 Apple TV 主畫面上的 Rivulet 圖像。"
+            "value" : "選擇 Apple TV 主畫面上的 Streamr 圖像。"
           }
         }
       }
@@ -7530,70 +7530,70 @@
         }
       }
     },
-    "Rivulet is free and open source. A tip helps keep it going." : {
+    "Streamr is free and open source. A tip helps keep it going." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet ist kostenlos und Open Source. Ein Trinkgeld hilft, es am Leben zu halten."
+            "value" : "Streamr ist kostenlos und Open Source. Ein Trinkgeld hilft, es am Leben zu halten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Rivulet είναι δωρεάν και ανοιχτού κώδικα. Ένα φιλοδώρημα το βοηθά να συνεχίσει."
+            "value" : "Το Streamr είναι δωρεάν και ανοιχτού κώδικα. Ένα φιλοδώρημα το βοηθά να συνεχίσει."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet est gratuit et open source. Un pourboire l’aide à continuer."
+            "value" : "Streamr est gratuit et open source. Un pourboire l’aide à continuer."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免费且开源。打赏有助于它持续发展。"
+            "value" : "Streamr 免费且开源。打赏有助于它持续发展。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免費且開源。打賞有助於它持續發展。"
+            "value" : "Streamr 免費且開源。打賞有助於它持續發展。"
           }
         }
       }
     },
-    "Rivulet is free and open source. A one-time tip helps keep it going and unlocks nothing." : {
+    "Streamr is free and open source. A one-time tip helps keep it going and unlocks nothing." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet ist kostenlos und Open Source. Ein einmaliges Trinkgeld hilft, es am Leben zu halten, und schaltet nichts frei."
+            "value" : "Streamr ist kostenlos und Open Source. Ein einmaliges Trinkgeld hilft, es am Leben zu halten, und schaltet nichts frei."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Rivulet είναι δωρεάν και ανοιχτού κώδικα. Ένα εφάπαξ φιλοδώρημα το βοηθά να συνεχίσει και δεν ξεκλειδώνει τίποτα."
+            "value" : "Το Streamr είναι δωρεάν και ανοιχτού κώδικα. Ένα εφάπαξ φιλοδώρημα το βοηθά να συνεχίσει και δεν ξεκλειδώνει τίποτα."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet est gratuit et open source. Un pourboire unique l’aide à continuer et ne débloque rien."
+            "value" : "Streamr est gratuit et open source. Un pourboire unique l’aide à continuer et ne débloque rien."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免费且开源。一次性打赏有助于它持续发展，不会解锁任何内容。"
+            "value" : "Streamr 免费且开源。一次性打赏有助于它持续发展，不会解锁任何内容。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免費且開源。一次性打賞有助於它持續發展，不會解鎖任何內容。"
+            "value" : "Streamr 免費且開源。一次性打賞有助於它持續發展，不會解鎖任何內容。"
           }
         }
       }
@@ -10580,30 +10580,30 @@
         }
       }
     },
-    "Customize how Rivulet looks: the sidebar, Top Shelf, hero banners, Home and library rows, and ratings." : {
+    "Customize how Streamr looks: the sidebar, Top Shelf, hero banners, Home and library rows, and ratings." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege fest, wie Rivulet aussieht: Seitenleiste, Top Shelf, Hero-Banner, Reihen auf der Startseite und in den Mediatheken sowie Bewertungen."
+            "value" : "Lege fest, wie Streamr aussieht: Seitenleiste, Top Shelf, Hero-Banner, Reihen auf der Startseite und in den Mediatheken sowie Bewertungen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Personnalisez l’apparence de Rivulet : barre latérale, Top Shelf, bannières, rangées de l’accueil et des bibliothèques, et notes."
+            "value" : "Personnalisez l’apparence de Streamr : barre latérale, Top Shelf, bannières, rangées de l’accueil et des bibliothèques, et notes."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "自定 Rivulet 的外观：边栏、Top Shelf、横幅、首页和资料库的行，以及评分。"
+            "value" : "自定 Streamr 的外观：边栏、Top Shelf、横幅、首页和资料库的行，以及评分。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "自訂 Rivulet 的外觀：側邊欄、Top Shelf、橫幅、首頁和資料庫的列，以及評分。"
+            "value" : "自訂 Streamr 的外觀：側邊欄、Top Shelf、橫幅、首頁和資料庫的列，以及評分。"
           }
         }
       }
@@ -17054,36 +17054,36 @@
         }
       }
     },
-    "If your provider gave you a guide link (XMLTV), enter it. Otherwise leave this empty: Rivulet uses the guide the playlist names, if it has one." : {
+    "If your provider gave you a guide link (XMLTV), enter it. Otherwise leave this empty: Streamr uses the guide the playlist names, if it has one." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn dir dein Anbieter einen Programm-Link (XMLTV) gegeben hat, gib ihn ein. Andernfalls lass das Feld leer: Rivulet verwendet dann das Programm, das in der Playlist angegeben ist, falls vorhanden."
+            "value" : "Wenn dir dein Anbieter einen Programm-Link (XMLTV) gegeben hat, gib ihn ein. Andernfalls lass das Feld leer: Streamr verwendet dann das Programm, das in der Playlist angegeben ist, falls vorhanden."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αν ο πάροχος έδωσε σύνδεσμο οδηγού XMLTV, πληκτρολόγησέ τον. Διαφορετικά, άφησέ τον κενό: το Rivulet χρησιμοποιεί τον οδηγό που ορίζει η λίστα, αν υπάρχει."
+            "value" : "Αν ο πάροχος έδωσε σύνδεσμο οδηγού XMLTV, πληκτρολόγησέ τον. Διαφορετικά, άφησέ τον κενό: το Streamr χρησιμοποιεί τον οδηγό που ορίζει η λίστα, αν υπάρχει."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si votre fournisseur vous a donné un lien de guide (XMLTV), saisissez-le. Sinon, laissez vide : Rivulet utilise le guide indiqué par la playlist, s’il y en a un."
+            "value" : "Si votre fournisseur vous a donné un lien de guide (XMLTV), saisissez-le. Sinon, laissez vide : Streamr utilise le guide indiqué par la playlist, s’il y en a un."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果你的服务商提供了节目指南链接（XMLTV），请在此输入。否则请留空：如果播放列表指定了节目指南，Rivulet 会使用它。"
+            "value" : "如果你的服务商提供了节目指南链接（XMLTV），请在此输入。否则请留空：如果播放列表指定了节目指南，Streamr 会使用它。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果你的服務供應商提供了節目表連結（XMLTV），請在此輸入。否則請留空：如果播放清單指定了節目表，Rivulet 會使用它。"
+            "value" : "如果你的服務供應商提供了節目表連結（XMLTV），請在此輸入。否則請留空：如果播放清單指定了節目表，Streamr 會使用它。"
           }
         }
       }
@@ -23734,36 +23734,36 @@
         }
       }
     },
-    "Play a movie or TV show on Rivulet" : {
+    "Play a movie or TV show on Streamr" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Einen Film oder eine TV-Sendung in Rivulet wiedergeben"
+            "value" : "Einen Film oder eine TV-Sendung in Streamr wiedergeben"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Παίξτε μια ταινία ή σειρά στο Rivulet"
+            "value" : "Παίξτε μια ταινία ή σειρά στο Streamr"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lire un film ou une série sur Rivulet"
+            "value" : "Lire un film ou une série sur Streamr"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rivulet 上播放电影或剧集"
+            "value" : "在 Streamr 上播放电影或剧集"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rivulet 上播放電影或影集"
+            "value" : "在 Streamr 上播放電影或影集"
           }
         }
       }
@@ -24248,36 +24248,36 @@
         }
       }
     },
-    "Please sign in to Rivulet first" : {
+    "Please sign in to Streamr first" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bitte melde dich zuerst bei Rivulet an"
+            "value" : "Bitte melde dich zuerst bei Streamr an"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνδεθείτε πρώτα στο Rivulet"
+            "value" : "Συνδεθείτε πρώτα στο Streamr"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veuillez d’abord vous connecter à Rivulet"
+            "value" : "Veuillez d’abord vous connecter à Streamr"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请先登录 Rivulet"
+            "value" : "请先登录 Streamr"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請先登入 Rivulet"
+            "value" : "請先登入 Streamr"
           }
         }
       }
@@ -27640,36 +27640,36 @@
         }
       }
     },
-    "Release notes for every version of Rivulet." : {
+    "Release notes for every version of Streamr." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versionshinweise zu jeder Version von Rivulet."
+            "value" : "Versionshinweise zu jeder Version von Streamr."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σημειώσεις έκδοσης για όλες τις εκδόσεις του Rivulet."
+            "value" : "Σημειώσεις έκδοσης για όλες τις εκδόσεις του Streamr."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notes de chaque version de Rivulet."
+            "value" : "Notes de chaque version de Streamr."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 各版本的更新说明。"
+            "value" : "Streamr 各版本的更新说明。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 各版本的更新說明。"
+            "value" : "Streamr 各版本的更新說明。"
           }
         }
       }
@@ -28614,36 +28614,36 @@
         }
       }
     },
-    "Results sent to Rivulet's diagnostics." : {
+    "Results sent to Streamr's diagnostics." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ergebnisse wurden an die Diagnose von Rivulet gesendet."
+            "value" : "Ergebnisse wurden an die Diagnose von Streamr gesendet."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τα αποτελέσματα στάλθηκαν στα διαγνωστικά του Rivulet."
+            "value" : "Τα αποτελέσματα στάλθηκαν στα διαγνωστικά του Streamr."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Résultats envoyés aux diagnostics de Rivulet."
+            "value" : "Résultats envoyés aux diagnostics de Streamr."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "结果已发送至 Rivulet 诊断。"
+            "value" : "结果已发送至 Streamr 诊断。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結果已傳送至 Rivulet 診斷。"
+            "value" : "結果已傳送至 Streamr 診斷。"
           }
         }
       }
@@ -28858,104 +28858,104 @@
         }
       }
     },
-    "Rivulet can't connect to %@. Check that the server is running and your network is connected. Recently loaded content is still available to browse." : {
+    "Streamr can't connect to %@. Check that the server is running and your network is connected. Recently loaded content is still available to browse." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet kann keine Verbindung zu %@ herstellen. Prüfe, ob der Server läuft und dein Netzwerk verbunden ist. Zuletzt geladene Inhalte kannst du weiterhin durchstöbern."
+            "value" : "Streamr kann keine Verbindung zu %@ herstellen. Prüfe, ob der Server läuft und dein Netzwerk verbunden ist. Zuletzt geladene Inhalte kannst du weiterhin durchstöbern."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Rivulet δεν συνδέεται στο %@. Βεβαιώσου ότι ο διακομιστής λειτουργεί και το δίκτυο είναι συνδεδεμένο. Μπορείς ακόμη να περιηγηθείς στο πρόσφατα φορτωμένο περιεχόμενο."
+            "value" : "Το Streamr δεν συνδέεται στο %@. Βεβαιώσου ότι ο διακομιστής λειτουργεί και το δίκτυο είναι συνδεδεμένο. Μπορείς ακόμη να περιηγηθείς στο πρόσφατα φορτωμένο περιεχόμενο."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet ne peut pas se connecter à %@. Vérifiez que le serveur est en marche et que votre réseau est connecté. Le contenu récent reste disponible."
+            "value" : "Streamr ne peut pas se connecter à %@. Vérifiez que le serveur est en marche et que votre réseau est connecté. Le contenu récent reste disponible."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 无法连接到 %@。请检查服务器是否正在运行，以及网络是否已连接。最近载入的内容仍可浏览。"
+            "value" : "Streamr 无法连接到 %@。请检查服务器是否正在运行，以及网络是否已连接。最近载入的内容仍可浏览。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 無法連線至 %@。請檢查伺服器是否正在執行，以及網路是否已連線。最近載入的內容仍可瀏覽。"
+            "value" : "Streamr 無法連線至 %@。請檢查伺服器是否正在執行，以及網路是否已連線。最近載入的內容仍可瀏覽。"
           }
         }
       }
     },
-    "Rivulet needs %@ Server %lld.%lld.%lld or newer." : {
+    "Streamr needs %@ Server %lld.%lld.%lld or newer." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet benötigt %1$@-Server %2$lld.%3$lld.%4$lld oder neuer."
+            "value" : "Streamr benötigt %1$@-Server %2$lld.%3$lld.%4$lld oder neuer."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Rivulet needs %1$@ Server %2$lld.%3$lld.%4$lld or newer."
+            "value" : "Streamr needs %1$@ Server %2$lld.%3$lld.%4$lld or newer."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet nécessite %1$@ Server %2$lld.%3$lld.%4$lld ou ultérieur."
+            "value" : "Streamr nécessite %1$@ Server %2$lld.%3$lld.%4$lld ou ultérieur."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 需要 %1$@ 服务器 %2$lld.%3$lld.%4$lld 或更高版本。"
+            "value" : "Streamr 需要 %1$@ 服务器 %2$lld.%3$lld.%4$lld 或更高版本。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 需要 %1$@ 伺服器 %2$lld.%3$lld.%4$lld 或更新版本。"
+            "value" : "Streamr 需要 %1$@ 伺服器 %2$lld.%3$lld.%4$lld 或更新版本。"
           }
         }
       }
     },
-    "Rivulet's license and the open-source software it uses, including FFmpeg (LGPL), libdovi, and Sentry." : {
+    "Streamr's license and the open-source software it uses, including FFmpeg (LGPL), libdovi, and Sentry." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Lizenz von Rivulet und die verwendete Open-Source-Software, darunter FFmpeg (LGPL), libdovi und Sentry."
+            "value" : "Die Lizenz von Streamr und die verwendete Open-Source-Software, darunter FFmpeg (LGPL), libdovi und Sentry."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η άδεια του Rivulet και το λογισμικό ανοιχτού κώδικα που χρησιμοποιεί, όπως FFmpeg (LGPL), libdovi και Sentry."
+            "value" : "Η άδεια του Streamr και το λογισμικό ανοιχτού κώδικα που χρησιμοποιεί, όπως FFmpeg (LGPL), libdovi και Sentry."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Licence de Rivulet et logiciels libres utilisés, dont FFmpeg (LGPL), libdovi et Sentry."
+            "value" : "Licence de Streamr et logiciels libres utilisés, dont FFmpeg (LGPL), libdovi et Sentry."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 的许可证，以及所用的开源软件，包括 FFmpeg (LGPL)、libdovi 和 Sentry。"
+            "value" : "Streamr 的许可证，以及所用的开源软件，包括 FFmpeg (LGPL)、libdovi 和 Sentry。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 的授權條款，以及所使用的開放原始碼軟體，包括 FFmpeg (LGPL)、libdovi 和 Sentry。"
+            "value" : "Streamr 的授權條款，以及所使用的開放原始碼軟體，包括 FFmpeg (LGPL)、libdovi 和 Sentry。"
           }
         }
       }
@@ -30070,36 +30070,36 @@
         }
       }
     },
-    "Search for movies and TV shows on Rivulet" : {
+    "Search for movies and TV shows on Streamr" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Filme und TV-Sendungen in Rivulet suchen"
+            "value" : "Filme und TV-Sendungen in Streamr suchen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναζήτηση ταινιών και σειρών στο Rivulet"
+            "value" : "Αναζήτηση ταινιών και σειρών στο Streamr"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rechercher des films et séries sur Rivulet"
+            "value" : "Rechercher des films et séries sur Streamr"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rivulet 中搜索电影和剧集"
+            "value" : "在 Streamr 中搜索电影和剧集"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Rivulet 中搜尋電影和影集"
+            "value" : "在 Streamr 中搜尋電影和影集"
           }
         }
       }
@@ -30676,36 +30676,36 @@
         }
       }
     },
-    "Sends a snapshot of Rivulet's setup and recent logs, and gives you a code to quote in a report. No titles, servers, addresses or passwords." : {
+    "Sends a snapshot of Streamr's setup and recent logs, and gives you a code to quote in a report. No titles, servers, addresses or passwords." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sendet eine Momentaufnahme der Einrichtung von Rivulet und der letzten Protokolle und gibt dir einen Code, den du in einer Meldung angeben kannst. Keine Titel, Server, Adressen oder Passwörter."
+            "value" : "Sendet eine Momentaufnahme der Einrichtung von Streamr und der letzten Protokolle und gibt dir einen Code, den du in einer Meldung angeben kannst. Keine Titel, Server, Adressen oder Passwörter."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στέλνει στιγμιότυπο των ρυθμίσεων και πρόσφατων αρχείων καταγραφής του Rivulet, με κωδικό αναφοράς. Δεν περιλαμβάνει τίτλους, διακομιστές, διευθύνσεις ή κωδικούς."
+            "value" : "Στέλνει στιγμιότυπο των ρυθμίσεων και πρόσφατων αρχείων καταγραφής του Streamr, με κωδικό αναφοράς. Δεν περιλαμβάνει τίτλους, διακομιστές, διευθύνσεις ή κωδικούς."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envoie un aperçu de la configuration de Rivulet et des journaux récents, avec un code à citer. Ni titres, ni serveurs, ni adresses, ni mots de passe."
+            "value" : "Envoie un aperçu de la configuration de Streamr et des journaux récents, avec un code à citer. Ni titres, ni serveurs, ni adresses, ni mots de passe."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "发送 Rivulet 设置和近期日志的快照，并提供一个代码，供你在报告中引用。不包含片名、服务器、地址或密码。"
+            "value" : "发送 Streamr 设置和近期日志的快照，并提供一个代码，供你在报告中引用。不包含片名、服务器、地址或密码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "傳送 Rivulet 設定和近期記錄的快照，並提供一組代碼，供你在回報時引用。不包含片名、伺服器、位址或密碼。"
+            "value" : "傳送 Streamr 設定和近期記錄的快照，並提供一組代碼，供你在回報時引用。不包含片名、伺服器、位址或密碼。"
           }
         }
       }
@@ -31424,30 +31424,30 @@
         }
       }
     },
-    "Shows the profile picker each time Rivulet opens, and when you come back after more than 30 seconds away: on the Home Screen, in another app or on the screensaver." : {
+    "Shows the profile picker each time Streamr opens, and when you come back after more than 30 seconds away: on the Home Screen, in another app or on the screensaver." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeigt die Profilauswahl bei jedem Start von Rivulet und wenn du nach über 30 Sekunden zurückkehrst: vom Home-Bildschirm, aus einer anderen App oder vom Bildschirmschoner."
+            "value" : "Zeigt die Profilauswahl bei jedem Start von Streamr und wenn du nach über 30 Sekunden zurückkehrst: vom Home-Bildschirm, aus einer anderen App oder vom Bildschirmschoner."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Affiche le sélecteur de profil à chaque ouverture de Rivulet et après plus de 30 secondes d’absence : écran d’accueil, autre app ou économiseur d’écran."
+            "value" : "Affiche le sélecteur de profil à chaque ouverture de Streamr et après plus de 30 secondes d’absence : écran d’accueil, autre app ou économiseur d’écran."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每次打开 Rivulet 时显示用户选择，离开超过 30 秒后返回时也会显示，包括回到主屏幕、切换到其他 App 或进入屏幕保护程序之后。"
+            "value" : "每次打开 Streamr 时显示用户选择，离开超过 30 秒后返回时也会显示，包括回到主屏幕、切换到其他 App 或进入屏幕保护程序之后。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每次開啟 Rivulet 時顯示使用者選擇，離開超過 30 秒後返回時也會顯示，包括回到主畫面、切換到其他 App 或進入螢幕保護程式之後。"
+            "value" : "每次開啟 Streamr 時顯示使用者選擇，離開超過 30 秒後返回時也會顯示，包括回到主畫面、切換到其他 App 或進入螢幕保護程式之後。"
           }
         }
       }
@@ -31718,70 +31718,70 @@
         }
       }
     },
-    "Sign in with the server, username and password from your IPTV provider (an Xtream Codes login). Rivulet loads the channels and guide." : {
+    "Sign in with the server, username and password from your IPTV provider (an Xtream Codes login). Streamr loads the channels and guide." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Melde dich mit Server, Benutzername und Passwort deines IPTV-Anbieters an (ein Login für Xtream Codes). Rivulet lädt die Sender und das Programm."
+            "value" : "Melde dich mit Server, Benutzername und Passwort deines IPTV-Anbieters an (ein Login für Xtream Codes). Streamr lädt die Sender und das Programm."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνδέσου με διακομιστή, όνομα χρήστη και κωδικό του παρόχου IPTV (Xtream Codes). Το Rivulet φορτώνει κανάλια και οδηγό."
+            "value" : "Συνδέσου με διακομιστή, όνομα χρήστη και κωδικό του παρόχου IPTV (Xtream Codes). Το Streamr φορτώνει κανάλια και οδηγό."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Connectez-vous avec le serveur, l’identifiant et le mot de passe de votre fournisseur IPTV (compte Xtream Codes). Rivulet charge chaînes et guide."
+            "value" : "Connectez-vous avec le serveur, l’identifiant et le mot de passe de votre fournisseur IPTV (compte Xtream Codes). Streamr charge chaînes et guide."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用 IPTV 提供商给你的服务器、用户名和密码登录（Xtream Codes 登录信息）。Rivulet 会载入频道和节目指南。"
+            "value" : "使用 IPTV 提供商给你的服务器、用户名和密码登录（Xtream Codes 登录信息）。Streamr 会载入频道和节目指南。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用 IPTV 供應商提供給你的伺服器、使用者名稱和密碼登入（Xtream Codes 登入資訊）。Rivulet 會載入頻道和節目表。"
+            "value" : "使用 IPTV 供應商提供給你的伺服器、使用者名稱和密碼登入（Xtream Codes 登入資訊）。Streamr 會載入頻道和節目表。"
           }
         }
       }
     },
-    "Sign in without typing a password: Rivulet shows a code to approve from a device already signed in to Jellyfin. Quick Connect has to be on in the server's dashboard." : {
+    "Sign in without typing a password: Streamr shows a code to approve from a device already signed in to Jellyfin. Quick Connect has to be on in the server's dashboard." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Anmelden ohne Passwort: Rivulet zeigt einen Code, den du auf einem bei Jellyfin angemeldeten Gerät bestätigst. Quick Connect muss im Server-Dashboard aktiv sein."
+            "value" : "Anmelden ohne Passwort: Streamr zeigt einen Code, den du auf einem bei Jellyfin angemeldeten Gerät bestätigst. Quick Connect muss im Server-Dashboard aktiv sein."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Συνδέσου χωρίς πληκτρολόγηση κωδικού: το Rivulet εμφανίζει έναν κωδικό έγκρισης από ήδη συνδεδεμένη συσκευή Jellyfin. Η «Γρήγορη σύνδεση» πρέπει να είναι ενεργή στον διακομιστή."
+            "value" : "Συνδέσου χωρίς πληκτρολόγηση κωδικού: το Streamr εμφανίζει έναν κωδικό έγκρισης από ήδη συνδεδεμένη συσκευή Jellyfin. Η «Γρήγορη σύνδεση» πρέπει να είναι ενεργή στον διακομιστή."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Connexion sans mot de passe : Rivulet affiche un code à approuver depuis un appareil connecté à Jellyfin. Quick Connect doit être activé sur le serveur."
+            "value" : "Connexion sans mot de passe : Streamr affiche un code à approuver depuis un appareil connecté à Jellyfin. Quick Connect doit être activé sur le serveur."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无需输入密码即可登录：Rivulet 会显示一个代码，供你在已登录 Jellyfin 的设备上批准。服务器的控制面板中必须开启“快速连接”。"
+            "value" : "无需输入密码即可登录：Streamr 会显示一个代码，供你在已登录 Jellyfin 的设备上批准。服务器的控制面板中必须开启“快速连接”。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無需輸入密碼即可登入：Rivulet 會顯示一組代碼，供你在已登入 Jellyfin 的裝置上核准。伺服器的控制面板中必須開啟「快速連線」。"
+            "value" : "無需輸入密碼即可登入：Streamr 會顯示一組代碼，供你在已登入 Jellyfin 的裝置上核准。伺服器的控制面板中必須開啟「快速連線」。"
           }
         }
       }
@@ -31848,36 +31848,36 @@
         }
       }
     },
-    "Sign out of your Plex account. Every Plex server on it leaves Rivulet until you sign in again." : {
+    "Sign out of your Plex account. Every Plex server on it leaves Streamr until you sign in again." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Meldet dich von deinem Plex-Account ab. Alle Plex-Server darin verschwinden aus Rivulet, bis du dich wieder anmeldest."
+            "value" : "Meldet dich von deinem Plex-Account ab. Alle Plex-Server darin verschwinden aus Streamr, bis du dich wieder anmeldest."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αποσύνδεση από τον λογαριασμό Plex. Όλοι οι διακομιστές Plex αφαιρούνται από το Rivulet μέχρι να συνδεθείς ξανά."
+            "value" : "Αποσύνδεση από τον λογαριασμό Plex. Όλοι οι διακομιστές Plex αφαιρούνται από το Streamr μέχρι να συνδεθείς ξανά."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Déconnecte votre compte Plex. Tous ses serveurs quittent Rivulet jusqu’à la prochaine connexion."
+            "value" : "Déconnecte votre compte Plex. Tous ses serveurs quittent Streamr jusqu’à la prochaine connexion."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出登录你的 Plex 账户。在你再次登录之前，该账户下的所有 Plex 服务器都会从 Rivulet 中移除。"
+            "value" : "退出登录你的 Plex 账户。在你再次登录之前，该账户下的所有 Plex 服务器都会从 Streamr 中移除。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "登出你的 Plex 帳號。在你再次登入之前，該帳號下的所有 Plex 伺服器都會從 Rivulet 中移除。"
+            "value" : "登出你的 Plex 帳號。在你再次登入之前，該帳號下的所有 Plex 伺服器都會從 Streamr 中移除。"
           }
         }
       }
@@ -34038,36 +34038,36 @@
         }
       }
     },
-    "Suggestions are off. Erase what Rivulet learned from what you watch, or keep it for if you turn them back on." : {
+    "Suggestions are off. Erase what Streamr learned from what you watch, or keep it for if you turn them back on." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vorschläge sind deaktiviert. Lösche, was Rivulet aus deinem Sehverhalten gelernt hat, oder behalte es, falls du sie wieder aktivierst."
+            "value" : "Vorschläge sind deaktiviert. Lösche, was Streamr aus deinem Sehverhalten gelernt hat, oder behalte es, falls du sie wieder aktivierst."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Οι προτάσεις είναι ανενεργές. Διάγραψε όσα έμαθε το Rivulet από τις προβολές σου ή κράτησέ τα για ενδεχόμενη επανενεργοποίηση."
+            "value" : "Οι προτάσεις είναι ανενεργές. Διάγραψε όσα έμαθε το Streamr από τις προβολές σου ή κράτησέ τα για ενδεχόμενη επανενεργοποίηση."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les suggestions sont désactivées. Effacez ce que Rivulet a appris de vos visionnages, ou gardez-le au cas où vous les réactiveriez."
+            "value" : "Les suggestions sont désactivées. Effacez ce que Streamr a appris de vos visionnages, ou gardez-le au cas où vous les réactiveriez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "建议已关闭。你可以清除 Rivulet 根据你的观看内容所学到的信息，也可以保留，以便日后重新开启。"
+            "value" : "建议已关闭。你可以清除 Streamr 根据你的观看内容所学到的信息，也可以保留，以便日后重新开启。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "建議已關閉。你可以清除 Rivulet 根據你的觀看內容所學到的資訊，也可以保留，以便日後重新開啟。"
+            "value" : "建議已關閉。你可以清除 Streamr 根據你的觀看內容所學到的資訊，也可以保留，以便日後重新開啟。"
           }
         }
       }
@@ -34794,52 +34794,52 @@
         }
       }
     },
-    "That server refused Rivulet." : {
+    "That server refused Streamr." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Server hat Rivulet abgewiesen."
+            "value" : "Der Server hat Streamr abgewiesen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής απέρριψε το Rivulet."
+            "value" : "Ο διακομιστής απέρριψε το Streamr."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce serveur a refusé Rivulet."
+            "value" : "Ce serveur a refusé Streamr."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该服务器拒绝了 Rivulet。"
+            "value" : "该服务器拒绝了 Streamr。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "該伺服器拒絕了 Rivulet。"
+            "value" : "該伺服器拒絕了 Streamr。"
           }
         }
       }
     },
-    "That user's password. Rivulet keeps it in the Keychain." : {
+    "That user's password. Streamr keeps it in the Keychain." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Passwort dieses Benutzers. Rivulet speichert es im Schlüsselbund."
+            "value" : "Das Passwort dieses Benutzers. Streamr speichert es im Schlüsselbund."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο κωδικός αυτού του χρήστη. Το Rivulet τον αποθηκεύει στην Κλειδοθήκη."
+            "value" : "Ο κωδικός αυτού του χρήστη. Το Streamr τον αποθηκεύει στην Κλειδοθήκη."
           }
         },
         "fr" : {
@@ -34851,13 +34851,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该用户的密码。Rivulet 会将其保存在钥匙串中。"
+            "value" : "该用户的密码。Streamr 会将其保存在钥匙串中。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "該使用者的密碼。Rivulet 會將其儲存在鑰匙圈中。"
+            "value" : "該使用者的密碼。Streamr 會將其儲存在鑰匙圈中。"
           }
         }
       }
@@ -35360,18 +35360,18 @@
         }
       }
     },
-    "The password your provider gave you. Rivulet keeps it in the Keychain." : {
+    "The password your provider gave you. Streamr keeps it in the Keychain." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Passwort, das du von deinem Anbieter erhalten hast. Rivulet speichert es im Schlüsselbund."
+            "value" : "Das Passwort, das du von deinem Anbieter erhalten hast. Streamr speichert es im Schlüsselbund."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο κωδικός του παρόχου σου. Το Rivulet τον αποθηκεύει στην Κλειδοθήκη."
+            "value" : "Ο κωδικός του παρόχου σου. Το Streamr τον αποθηκεύει στην Κλειδοθήκη."
           }
         },
         "fr" : {
@@ -35383,13 +35383,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的提供商给你的密码。Rivulet 会将其保存在钥匙串中。"
+            "value" : "你的提供商给你的密码。Streamr 会将其保存在钥匙串中。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的供應商提供給你的密碼。Rivulet 會將其儲存在鑰匙圈中。"
+            "value" : "你的供應商提供給你的密碼。Streamr 會將其儲存在鑰匙圈中。"
           }
         }
       }
@@ -36690,42 +36690,42 @@
         }
       }
     },
-    "This server runs Jellyfin %@. Rivulet needs %lld.%lld or newer." : {
+    "This server runs Jellyfin %@. Streamr needs %lld.%lld or newer." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf diesem Server läuft Jellyfin %@. Rivulet benötigt %lld.%lld oder neuer."
+            "value" : "Auf diesem Server läuft Jellyfin %@. Streamr benötigt %lld.%lld oder neuer."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "This server runs Jellyfin %1$@. Rivulet needs %2$lld.%3$lld or newer."
+            "value" : "This server runs Jellyfin %1$@. Streamr needs %2$lld.%3$lld or newer."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής εκτελεί Jellyfin %1$@. Το Rivulet απαιτεί έκδοση %2$lld.%3$lld ή νεότερη."
+            "value" : "Ο διακομιστής εκτελεί Jellyfin %1$@. Το Streamr απαιτεί έκδοση %2$lld.%3$lld ή νεότερη."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce serveur exécute Jellyfin %1$@. Rivulet nécessite %2$lld.%3$lld ou ultérieur."
+            "value" : "Ce serveur exécute Jellyfin %1$@. Streamr nécessite %2$lld.%3$lld ou ultérieur."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此服务器运行的是 Jellyfin %1$@。Rivulet 需要 %2$lld.%3$lld 或更高版本。"
+            "value" : "此服务器运行的是 Jellyfin %1$@。Streamr 需要 %2$lld.%3$lld 或更高版本。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此伺服器執行的是 Jellyfin %1$@。Rivulet 需要 %2$lld.%3$lld 或更新版本。"
+            "value" : "此伺服器執行的是 Jellyfin %1$@。Streamr 需要 %2$lld.%3$lld 或更新版本。"
           }
         }
       }
@@ -38186,36 +38186,36 @@
         }
       }
     },
-    "Tvheadend didn't give Rivulet a stream for this user. Check its streaming rights, or update Tvheadend." : {
+    "Tvheadend didn't give Streamr a stream for this user. Check its streaming rights, or update Tvheadend." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend hat Rivulet für diesen Benutzer keinen Stream geliefert. Prüfe seine Streaming-Rechte oder aktualisiere Tvheadend."
+            "value" : "Tvheadend hat Streamr für diesen Benutzer keinen Stream geliefert. Prüfe seine Streaming-Rechte oder aktualisiere Tvheadend."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Tvheadend δεν έδωσε ροή στο Rivulet για αυτόν τον χρήστη. Έλεγξε δικαιώματα μετάδοσης ή ενημέρωσε το Tvheadend."
+            "value" : "Το Tvheadend δεν έδωσε ροή στο Streamr για αυτόν τον χρήστη. Έλεγξε δικαιώματα μετάδοσης ή ενημέρωσε το Tvheadend."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend n’a pas fourni de flux à Rivulet pour cet utilisateur. Vérifiez ses droits de streaming, ou mettez Tvheadend à jour."
+            "value" : "Tvheadend n’a pas fourni de flux à Streamr pour cet utilisateur. Vérifiez ses droits de streaming, ou mettez Tvheadend à jour."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend 没有为该用户向 Rivulet 提供流。请检查其串流权限，或更新 Tvheadend。"
+            "value" : "Tvheadend 没有为该用户向 Streamr 提供流。请检查其串流权限，或更新 Tvheadend。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend 沒有為該使用者向 Rivulet 提供串流。請檢查其串流權限，或更新 Tvheadend。"
+            "value" : "Tvheadend 沒有為該使用者向 Streamr 提供串流。請檢查其串流權限，或更新 Tvheadend。"
           }
         }
       }
@@ -39108,98 +39108,98 @@
         }
       }
     },
-    "Used once, to fetch your Dispatcharr API key. Rivulet keeps the key, not the password." : {
+    "Used once, to fetch your Dispatcharr API key. Streamr keeps the key, not the password." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wird nur einmal verwendet, um deinen Dispatcharr-API-Schlüssel abzurufen. Rivulet speichert den Schlüssel, nicht das Passwort."
+            "value" : "Wird nur einmal verwendet, um deinen Dispatcharr-API-Schlüssel abzurufen. Streamr speichert den Schlüssel, nicht das Passwort."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείται μία φορά για λήψη του κλειδιού API Dispatcharr. Το Rivulet αποθηκεύει το κλειδί και όχι τον κωδικό."
+            "value" : "Χρησιμοποιείται μία φορά για λήψη του κλειδιού API Dispatcharr. Το Streamr αποθηκεύει το κλειδί και όχι τον κωδικό."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utilisé une fois, pour obtenir votre clé API Dispatcharr. Rivulet garde la clé, pas le mot de passe."
+            "value" : "Utilisé une fois, pour obtenir votre clé API Dispatcharr. Streamr garde la clé, pas le mot de passe."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅使用一次，用于获取你的 Dispatcharr API 密钥。Rivulet 保存的是密钥，而不是密码。"
+            "value" : "仅使用一次，用于获取你的 Dispatcharr API 密钥。Streamr 保存的是密钥，而不是密码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "僅使用一次，用於取得你的 Dispatcharr API 金鑰。Rivulet 儲存的是金鑰，而不是密碼。"
+            "value" : "僅使用一次，用於取得你的 Dispatcharr API 金鑰。Streamr 儲存的是金鑰，而不是密碼。"
           }
         }
       }
     },
-    "Used once, to sign in. Rivulet keeps the access token %@ returns, not the password. Leave it empty if your user has none." : {
+    "Used once, to sign in. Streamr keeps the access token %@ returns, not the password. Leave it empty if your user has none." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wird nur einmal zum Anmelden verwendet. Rivulet speichert das Zugriffstoken von %@, nicht das Passwort. Lass das Feld leer, wenn dein Benutzer keins hat."
+            "value" : "Wird nur einmal zum Anmelden verwendet. Streamr speichert das Zugriffstoken von %@, nicht das Passwort. Lass das Feld leer, wenn dein Benutzer keins hat."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utilisé une fois, pour se connecter. Rivulet garde le jeton d’accès renvoyé par %@, pas le mot de passe. Laissez vide si l’utilisateur n’en a pas."
+            "value" : "Utilisé une fois, pour se connecter. Streamr garde le jeton d’accès renvoyé par %@, pas le mot de passe. Laissez vide si l’utilisateur n’en a pas."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅使用一次，用于登录。Rivulet 保存 %@ 返回的访问令牌，而不是密码。如果你的用户没有密码，请留空。"
+            "value" : "仅使用一次，用于登录。Streamr 保存 %@ 返回的访问令牌，而不是密码。如果你的用户没有密码，请留空。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "僅使用一次，用於登入。Rivulet 儲存 %@ 回傳的存取權杖，而不是密碼。如果你的使用者沒有密碼，請留空。"
+            "value" : "僅使用一次，用於登入。Streamr 儲存 %@ 回傳的存取權杖，而不是密碼。如果你的使用者沒有密碼，請留空。"
           }
         }
       }
     },
-    "Used once, to sign in. Rivulet keeps the access token Jellyfin returns, not the password." : {
+    "Used once, to sign in. Streamr keeps the access token Jellyfin returns, not the password." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wird nur einmal zum Anmelden verwendet. Rivulet speichert das Zugriffstoken von Jellyfin, nicht das Passwort."
+            "value" : "Wird nur einmal zum Anmelden verwendet. Streamr speichert das Zugriffstoken von Jellyfin, nicht das Passwort."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείται μία φορά για σύνδεση. Το Rivulet αποθηκεύει το token πρόσβασης του Jellyfin και όχι τον κωδικό."
+            "value" : "Χρησιμοποιείται μία φορά για σύνδεση. Το Streamr αποθηκεύει το token πρόσβασης του Jellyfin και όχι τον κωδικό."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utilisé une fois, pour se connecter. Rivulet garde le jeton d’accès renvoyé par Jellyfin, pas le mot de passe."
+            "value" : "Utilisé une fois, pour se connecter. Streamr garde le jeton d’accès renvoyé par Jellyfin, pas le mot de passe."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅使用一次，用于登录。Rivulet 保存 Jellyfin 返回的访问令牌，而不是密码。"
+            "value" : "仅使用一次，用于登录。Streamr 保存 Jellyfin 返回的访问令牌，而不是密码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "僅使用一次，用於登入。Rivulet 儲存 Jellyfin 回傳的存取權杖，而不是密碼。"
+            "value" : "僅使用一次，用於登入。Streamr 儲存 Jellyfin 回傳的存取權杖，而不是密碼。"
           }
         }
       }
@@ -39464,30 +39464,30 @@
         }
       }
     },
-    "See how much Rivulet has cached, and clear it." : {
+    "See how much Streamr has cached, and clear it." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sieh, wie viel Rivulet zwischengespeichert hat, und leere den Speicher."
+            "value" : "Sieh, wie viel Streamr zwischengespeichert hat, und leere den Speicher."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voir le cache de Rivulet et le vider."
+            "value" : "Voir le cache de Streamr et le vider."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "查看 Rivulet 已缓存的数据量，并将其清除。"
+            "value" : "查看 Streamr 已缓存的数据量，并将其清除。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "檢視 Rivulet 已快取的資料量，並將其清除。"
+            "value" : "檢視 Streamr 已快取的資料量，並將其清除。"
           }
         }
       }
@@ -40006,36 +40006,36 @@
         }
       }
     },
-    "Welcome to Rivulet" : {
+    "Welcome to Streamr" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei Rivulet"
+            "value" : "Willkommen bei Streamr"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Καλώς ήρθες στο Rivulet"
+            "value" : "Καλώς ήρθες στο Streamr"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue dans Rivulet"
+            "value" : "Bienvenue dans Streamr"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 Rivulet"
+            "value" : "欢迎使用 Streamr"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "歡迎使用 Rivulet"
+            "value" : "歡迎使用 Streamr"
           }
         }
       }
@@ -40984,36 +40984,36 @@
         }
       }
     },
-    "Your Dispatcharr server. Rivulet loads its channels and guide, and records through it if you sign in." : {
+    "Your Dispatcharr server. Streamr loads its channels and guide, and records through it if you sign in." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Dispatcharr-Server. Rivulet lädt seine Sender und sein Programm und nimmt darüber auf, wenn du dich anmeldest."
+            "value" : "Dein Dispatcharr-Server. Streamr lädt seine Sender und sein Programm und nimmt darüber auf, wenn du dich anmeldest."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής Dispatcharr. Το Rivulet φορτώνει κανάλια και οδηγό και, αν συνδεθείς, πραγματοποιεί εγγραφές."
+            "value" : "Ο διακομιστής Dispatcharr. Το Streamr φορτώνει κανάλια και οδηγό και, αν συνδεθείς, πραγματοποιεί εγγραφές."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre serveur Dispatcharr. Rivulet charge ses chaînes et son guide, et enregistre via lui si vous vous connectez."
+            "value" : "Votre serveur Dispatcharr. Streamr charge ses chaînes et son guide, et enregistre via lui si vous vous connectez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Dispatcharr 服务器。Rivulet 会载入其频道和节目指南，登录后还可通过它录制。"
+            "value" : "你的 Dispatcharr 服务器。Streamr 会载入其频道和节目指南，登录后还可通过它录制。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Dispatcharr 伺服器。Rivulet 會載入其頻道和節目表，登入後還可透過它錄影。"
+            "value" : "你的 Dispatcharr 伺服器。Streamr 會載入其頻道和節目表，登入後還可透過它錄影。"
           }
         }
       }
@@ -41284,70 +41284,70 @@
         }
       }
     },
-    "Your Threadfin server. Rivulet loads its playlist and guide from the address." : {
+    "Your Threadfin server. Streamr loads its playlist and guide from the address." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Threadfin-Server. Rivulet lädt Playlist und Programm von dieser Adresse."
+            "value" : "Dein Threadfin-Server. Streamr lädt Playlist und Programm von dieser Adresse."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής Threadfin. Το Rivulet φορτώνει τη λίστα και τον οδηγό από τη διεύθυνση."
+            "value" : "Ο διακομιστής Threadfin. Το Streamr φορτώνει τη λίστα και τον οδηγό από τη διεύθυνση."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre serveur Threadfin. Rivulet charge sa playlist et son guide depuis l’adresse."
+            "value" : "Votre serveur Threadfin. Streamr charge sa playlist et son guide depuis l’adresse."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Threadfin 服务器。Rivulet 会从该地址载入其播放列表和节目指南。"
+            "value" : "你的 Threadfin 服务器。Streamr 会从该地址载入其播放列表和节目指南。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Threadfin 伺服器。Rivulet 會從該位址載入其播放列表和節目表。"
+            "value" : "你的 Threadfin 伺服器。Streamr 會從該位址載入其播放列表和節目表。"
           }
         }
       }
     },
-    "Your tip helps keep Rivulet going." : {
+    "Your tip helps keep Streamr going." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Trinkgeld hilft, Rivulet am Leben zu halten."
+            "value" : "Dein Trinkgeld hilft, Streamr am Leben zu halten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το φιλοδώρημά σου βοηθά το Rivulet να συνεχίσει."
+            "value" : "Το φιλοδώρημά σου βοηθά το Streamr να συνεχίσει."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre pourboire aide Rivulet à continuer."
+            "value" : "Votre pourboire aide Streamr à continuer."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的打赏能帮助 Rivulet 持续更新。"
+            "value" : "你的打赏能帮助 Streamr 持续更新。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的打賞能幫助 Rivulet 持續更新。"
+            "value" : "你的打賞能幫助 Streamr 持續更新。"
           }
         }
       }
@@ -41386,58 +41386,58 @@
         }
       }
     },
-    "Your Tvheadend server. Rivulet loads its channels and guide, and records through it if you sign in." : {
+    "Your Tvheadend server. Streamr loads its channels and guide, and records through it if you sign in." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Tvheadend-Server. Rivulet lädt seine Sender und sein Programm und nimmt darüber auf, wenn du dich anmeldest."
+            "value" : "Dein Tvheadend-Server. Streamr lädt seine Sender und sein Programm und nimmt darüber auf, wenn du dich anmeldest."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής Tvheadend. Το Rivulet φορτώνει τα κανάλια και τον οδηγό και, αν συνδεθείς, πραγματοποιεί εγγραφές."
+            "value" : "Ο διακομιστής Tvheadend. Το Streamr φορτώνει τα κανάλια και τον οδηγό και, αν συνδεθείς, πραγματοποιεί εγγραφές."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre serveur Tvheadend. Rivulet charge ses chaînes et son guide, et enregistre via lui si vous vous connectez."
+            "value" : "Votre serveur Tvheadend. Streamr charge ses chaînes et son guide, et enregistre via lui si vous vous connectez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Tvheadend 服务器。Rivulet 会载入其频道和节目指南，登录后还可通过它录制。"
+            "value" : "你的 Tvheadend 服务器。Streamr 会载入其频道和节目指南，登录后还可通过它录制。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的 Tvheadend 伺服器。Rivulet 會載入其頻道和節目表，登入後還可透過它錄影。"
+            "value" : "你的 Tvheadend 伺服器。Streamr 會載入其頻道和節目表，登入後還可透過它錄影。"
           }
         }
       }
     },
-    "Your year on Rivulet: what you watched most, your biggest day and when you watch." : {
+    "Your year on Streamr: what you watched most, your biggest day and when you watch." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Jahr mit Rivulet: was du am meisten gesehen hast, dein stärkster Tag und wann du schaust."
+            "value" : "Dein Jahr mit Streamr: was du am meisten gesehen hast, dein stärkster Tag und wann du schaust."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你在 Rivulet 的一年：看得最多的内容、观看最多的一天，以及你的观看时段。"
+            "value" : "你在 Streamr 的一年：看得最多的内容、观看最多的一天，以及你的观看时段。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你在 Rivulet 的一年：看得最多的內容、觀看最多的一天，以及你的觀看時段。"
+            "value" : "你在 Streamr 的一年：看得最多的內容、觀看最多的一天，以及你的觀看時段。"
           }
         }
       }
@@ -43579,46 +43579,46 @@
         }
       }
     },
-    "Remove a user you added from Rivulet." : {
+    "Remove a user you added from Streamr." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Einen hinzugefügten Benutzer aus Rivulet entfernen."
+            "value" : "Einen hinzugefügten Benutzer aus Streamr entfernen."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从 Rivulet 中移除你添加的用户。"
+            "value" : "从 Streamr 中移除你添加的用户。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從 Rivulet 中移除你新增的使用者。"
+            "value" : "從 Streamr 中移除你新增的使用者。"
           }
         }
       }
     },
-    "Remove this user from Rivulet. The user stays on the server." : {
+    "Remove this user from Streamr. The user stays on the server." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diesen Benutzer aus Rivulet entfernen. Auf dem Server bleibt er erhalten."
+            "value" : "Diesen Benutzer aus Streamr entfernen. Auf dem Server bleibt er erhalten."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从 Rivulet 中移除此用户。该用户仍保留在服务器上。"
+            "value" : "从 Streamr 中移除此用户。该用户仍保留在服务器上。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從 Rivulet 中移除此使用者。該使用者仍保留在伺服器上。"
+            "value" : "從 Streamr 中移除此使用者。該使用者仍保留在伺服器上。"
           }
         }
       }

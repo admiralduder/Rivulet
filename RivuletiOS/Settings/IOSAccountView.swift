@@ -301,7 +301,7 @@ private struct IOSTipJarView: View {
                     ProgressView()
                 }
             } footer: {
-                Text("Rivulet is free and open source. A tip helps keep it going.")
+                Text("Streamr is free and open source. A tip helps keep it going.")
             }
         }
         .navigationTitle("Leave a Tip")
@@ -309,7 +309,7 @@ private struct IOSTipJarView: View {
         .alert("Thank You", isPresented: $thanked) {
             Button("OK") {}
         } message: {
-            Text("Your tip helps keep Rivulet going.")
+            Text("Your tip helps keep Streamr going.")
         }
     }
 }

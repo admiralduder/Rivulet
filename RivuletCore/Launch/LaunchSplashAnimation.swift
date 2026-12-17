@@ -3,17 +3,18 @@
 
 import CoreGraphics
 import Foundation
+import CoreText
 import QuartzCore
 
-/// The launch splash: the app icon, assembled. It opens on the icon's starry sky (the launch screen
-/// shows the same sky, so the hand-over is invisible), a line of light comes in from the left and draws
-/// the icon's river R along its ribbon, a light runs down it while Home loads, and it zooms away into
-/// Home once Home is ready.
+/// The launch splash: the Streamr icon, assembled. It opens on the icon's navy sky (the launch screen
+/// shows the same sky, so the hand-over is invisible); the rear play triangle slides in from the left,
+/// the front one follows and settles over it, the name fades in below, and a soft glow breathes behind
+/// the mark while Home loads. It zooms away into Home once Home is ready.
 ///
 /// One layer tree for every app. The host view (tvOS `LaunchSplashView`, iOS `IOSLaunchSplashView`,
-/// Mac `MacLaunchSplashView`) loads the two images from `Launch.xcassets`, supplies its platform's
-/// screen blend, adds `layer` and calls `layout(in:)` from its own layout pass. The tree assumes a
-/// top-left origin.
+/// Mac `MacLaunchSplashView`) adds `layer` and calls `layout(in:)` from its own layout pass. The mark
+/// and the name are vector paths, so they are sharp at any scale with no screen scale passed in. The
+/// tree assumes a top-left origin.
 ///
 /// Core Animation only, no display link and no SwiftUI animation: the splash is up while launch keeps
 /// the main thread busiest, and these animations run in the render server, so they hold their pace
@@ -37,456 +38,200 @@ final class LaunchSplashAnimation {
     #endif
 
     private enum Timing {
-        /// The stars come out over the sky the launch screen showed.
-        static let starsFade: CFTimeInterval = 0.6
-        /// The R is whole 0.75 s after the first frame: `drawDelay + draw`.
-        static let drawDelay: CFTimeInterval = 0.05
-        /// The line streaks in from the left, slowing to the pace it writes the R at, then writes it,
-        /// easing off along the tail. The writing curve starts at slope 1, so the two meet at one speed.
-        static let entry: CFTimeInterval = 0.15
-        static let write: CFTimeInterval = 0.55
-        static let draw = entry + write
-        static let writeCurve = (x1: 0.3, y1: 0.3, x2: 0.6, y2: 0.95)
-        /// The sparkle around the ribbon, which no slice holds, fades in as the line finishes.
-        static let rest: CFTimeInterval = 0.25
-        /// The line fades in over this as it comes in from the edge.
-        static let penIn: CFTimeInterval = 0.05
-        /// The light starts once the R is whole and its sparkle has come in.
-        static let sheenDelay = drawDelay + draw + rest
-        static let sheenTrip: CFTimeInterval = 1.7
-        static let sheenRest: CFTimeInterval = 0.8
-        static let skyDrift: CFTimeInterval = 20
-        static let bloomBreath: CFTimeInterval = 2.6
+        /// The rear triangle slides in, then the front one, overlapping.
+        static let rearDelay: CFTimeInterval = 0.05
+        static let frontDelay: CFTimeInterval = 0.2
+        static let slide: CFTimeInterval = 0.5
+        static let nameDelay: CFTimeInterval = 0.45
+        static let nameFade: CFTimeInterval = 0.4
+        /// The mark is whole by then; the exit waits for it.
+        static let settled = frontDelay + slide
+        static let glowBreath: CFTimeInterval = 2.4
         /// Home is ready when the exit starts, so it is short.
         static let exit: CFTimeInterval = 0.25
-        /// Key frames sampled along the draw.
-        static let samples = 120
     }
 
     private enum Layout {
-        /// The R's height in screen heights.
-        static let riverHeight: CGFloat = 0.5
-        /// The R's widest, in screen widths: a portrait phone is narrower than the R is wide.
-        static let riverMaxWidth: CGFloat = 0.7
-        /// The light follows the R down and slightly right, as it flows.
-        static let flowLean: CGFloat = 0.3
-        /// The light's band, in R heights.
-        static let sheenBand: CGFloat = 0.42
-        static let sheenPeak: CGFloat = 0.55
-        static let bloomSize: CGFloat = 1.7
-        static let skyDriftScale: CGFloat = 1.06
+        /// The mark's height in screen heights, capped by width for a portrait phone.
+        static let markHeight: CGFloat = 0.30
+        static let markMaxWidth: CGFloat = 0.6
+        /// Each triangle's side, in mark heights, and how far apart their centres sit.
+        static let triangle: CGFloat = 1.0
+        static let offset: CGFloat = 0.40
+        /// How far each triangle travels in, in mark heights.
+        static let travel: CGFloat = 0.35
+        static let nameHeight: CGFloat = 0.30
+        static let nameGap: CGFloat = 0.32
+        static let glowSize: CGFloat = 2.6
         static let exitScale: CGFloat = 1.12
-        static let starCount = 16
-        /// The drawing line, in R heights: a short bright trail over a longer faint one, and its head
-        /// (a hot core in a soft warm halo, which also covers the reveal's front).
-        static let penTrail: CGFloat = 0.14
-        static let penTail: CGFloat = 0.34
-        static let penWidth: CGFloat = 0.006
-        /// A wide faint stroke under the bright trail gives it its glow. A layer shadow would too, but
-        /// costs an offscreen pass every frame the line moves, the busiest frames of the launch.
-        static let penGlow: CGFloat = 0.03
-        static let penCore: CGFloat = 0.06
-        static let penHalo: CGFloat = 0.24
-        /// The R is uncovered in this many slices of the arrival map, each fading in over `feather` of
-        /// the line's length once the head has passed it.
-        static let slices = 64
-        static let feather: CGFloat = 0.05
-        /// The line dissolves over the last stretch of the R, this share of its length, so it thins out
-        /// with the tail's strands rather than stopping in empty sky past them.
-        static let penDissolve: CGFloat = 0.25
     }
 
-    /// The root of the splash; black, so fading it out shows what is behind.
+    private enum Palette {
+        static let skyTop = CGColor(srgbRed: 0x10 / 255, green: 0x29 / 255, blue: 0x5E / 255, alpha: 1)
+        static let skyBottom = CGColor(srgbRed: 0x05 / 255, green: 0x0B / 255, blue: 0x1C / 255, alpha: 1)
+        static let rear = CGColor(srgbRed: 0x2F / 255, green: 0x6F / 255, blue: 0xE0 / 255, alpha: 1)
+        static let front = CGColor(srgbRed: 0x6C / 255, green: 0xC4 / 255, blue: 0xFF / 255, alpha: 0.92)
+        static let glow = CGColor(srgbRed: 0x2E / 255, green: 0x7B / 255, blue: 0xFF / 255, alpha: 0.4)
+        static let clearGlow = CGColor(srgbRed: 0x2E / 255, green: 0x7B / 255, blue: 0xFF / 255, alpha: 0)
+        static let name = CGColor(srgbRed: 1, green: 1, blue: 1, alpha: 0.95)
+    }
+
+    /// The root of the splash; its sky fades with it, so Home shows through the exit.
     let layer = CALayer()
-    private let sky = CALayer()
-    private let stars = CALayer()
-    /// The R and everything drawn with it, so the exit zooms them as one.
+    private let sky = CAGradientLayer()
+    /// The mark, glow and name, so the exit zooms them as one.
     private let logo = CALayer()
-    private let bloom = CAGradientLayer()
-    private let river = CALayer()
-    /// Uncovers the R behind the line: slices of the arrival map, then the sparkle around it.
-    private let drawMask = CALayer()
-    private let restOfArt = CALayer()
-    private var slices: [(layer: CALayer, box: CGRect, arrival: CGFloat)] = []
-    private var mapSize: CGSize = .zero
-    /// The line of light that draws the R: a bright trail over a faint one, and its head.
-    private let pen = CAShapeLayer()
-    private let penTail = CAShapeLayer()
-    private let penGlow = CAShapeLayer()
-    private let penHead = CALayer()
-    private let penHalo = CAGradientLayer()
-    private let penCore = CALayer()
-    private let sheen = CALayer()
-    private let sheenMask = CALayer()
-    private let sheenBand = CAGradientLayer()
-    private let art: CGImage?
-    private let screenBlend: Any?
+    private let glow = CAGradientLayer()
+    private let rear = CAShapeLayer()
+    private let front = CAShapeLayer()
+    private let name = CAShapeLayer()
     private let reduceMotion: Bool
 
-    /// Each star's place in unit coordinates, so a resize keeps the sky.
-    private var starPlaces: [CGPoint] = []
     private var laidOutSize: CGSize = .zero
-    private var hasStarted = false
+    private var startedAt: CFTimeInterval?
     private var isFinishing = false
 
     /// - Parameters:
-    ///   - river: `LaunchRiver`, the icon's R on clear.
-    ///   - sky: `WelcomeStars`, the icon's sky: its back layer.
-    ///   - screenBlend: the platform's screen compositing filter: `"screenBlendMode"` on UIKit,
-    ///     a `CIScreenBlendMode` filter on AppKit.
-    ///   - reduceMotion: fades the R in instead of drawing it, and holds the sky and stars still.
-    ///   - arrivals: the arrival map's bytes; nil reads `LaunchRiverArrivals.bin` from the app bundle.
+    ///   - river, sky: unused since the Streamr mark is drawn as paths; kept so the hosts stay as they were.
+    ///   - screenBlend: unused, for the same reason.
+    ///   - reduceMotion: fades the mark in instead of sliding it, and holds the glow still.
+    ///   - arrivals: unused; the arrival map only fed the old R draw.
     init(river riverImage: CGImage?, sky skyImage: CGImage?, screenBlend: Any?, reduceMotion: Bool,
          arrivals: Data? = nil) {
-        art = riverImage
-        self.screenBlend = screenBlend
         self.reduceMotion = reduceMotion
-        layer.backgroundColor = CGColor(gray: 0, alpha: 1)
-        layer.masksToBounds = true
-
-        sky.contents = skyImage
-        sky.contentsGravity = .resizeAspectFill
+        layer.backgroundColor = Palette.skyBottom
+        sky.colors = [Palette.skyTop, Palette.skyBottom]
+        sky.startPoint = CGPoint(x: 0.5, y: 0)
+        sky.endPoint = CGPoint(x: 0.5, y: 1)
         layer.addSublayer(sky)
-        layer.addSublayer(stars)
-
-        bloom.type = .radial
-        bloom.colors = [CGColor(srgbRed: 0.42, green: 0.36, blue: 0.95, alpha: 0.30),
-                        CGColor(srgbRed: 0.30, green: 0.45, blue: 0.95, alpha: 0.10),
-                        CGColor(srgbRed: 0.30, green: 0.45, blue: 0.95, alpha: 0)]
-        bloom.locations = [0, 0.45, 1]
-        bloom.startPoint = CGPoint(x: 0.5, y: 0.5)
-        bloom.endPoint = CGPoint(x: 1, y: 1)
-        logo.addSublayer(bloom)
-
-        river.contents = art
-        river.contentsGravity = .resizeAspect
-        if !reduceMotion, let map = arrivals ?? Self.bundledArrivals, let sliced = Self.slices(of: map, count: Layout.slices) {
-            mapSize = sliced.size
-            for slice in sliced.slices {
-                let layer = CALayer()
-                layer.contents = slice.image
-                layer.opacity = 0
-                drawMask.addSublayer(layer)
-                slices.append((layer, slice.box, slice.arrival))
-            }
-            restOfArt.backgroundColor = CGColor(gray: 1, alpha: 1)
-            restOfArt.opacity = 0
-            drawMask.addSublayer(restOfArt)
-            river.mask = drawMask
+        glow.type = .radial
+        glow.colors = [Palette.glow, Palette.clearGlow]
+        glow.startPoint = CGPoint(x: 0.5, y: 0.5)
+        glow.endPoint = CGPoint(x: 1, y: 1)
+        rear.fillColor = Palette.rear
+        front.fillColor = Palette.front
+        name.fillColor = Palette.name
+        for part in [glow, rear, front, name] as [CALayer] {
+            part.opacity = 0
+            logo.addSublayer(part)
         }
-        logo.addSublayer(river)
-
-        // The light is a soft band clipped to the R's own shape, screened over it.
-        sheenMask.contents = art
-        sheenMask.contentsGravity = .resizeAspect
-        sheen.mask = sheenMask
-        sheen.compositingFilter = screenBlend
-        sheen.opacity = 0
-        let peak = { (alpha: CGFloat) in CGColor(srgbRed: 1, green: 0.97, blue: 0.92, alpha: alpha) }
-        sheenBand.colors = [peak(0), peak(Layout.sheenPeak), peak(0)]
-        sheenBand.startPoint = CGPoint(x: 0.5, y: 0)
-        sheenBand.endPoint = CGPoint(x: 0.5, y: 1)
-        sheen.addSublayer(sheenBand)
-        logo.addSublayer(sheen)
-
-        // The drawing line: a glowing trail with a bright head, screened over the sky and the R.
-        let warm = { (alpha: CGFloat) in CGColor(srgbRed: 1, green: 0.95, blue: 0.86, alpha: alpha) }
-        for (trail, color) in [(penGlow, CGColor(srgbRed: 1, green: 0.8, blue: 0.6, alpha: 0.2)),
-                               (penTail, warm(0.35)), (pen, warm(0.95))] {
-            trail.fillColor = nil
-            trail.strokeColor = color
-            trail.lineCap = .round
-            trail.lineJoin = .round
-            trail.strokeStart = 0
-            trail.strokeEnd = 0
-            trail.compositingFilter = screenBlend
-            trail.opacity = 0
-            logo.addSublayer(trail)
-        }
-        penHalo.type = .radial
-        penHalo.colors = [CGColor(srgbRed: 1, green: 0.88, blue: 0.7, alpha: 0.55),
-                          CGColor(srgbRed: 1, green: 0.8, blue: 0.6, alpha: 0.18),
-                          CGColor(srgbRed: 1, green: 0.8, blue: 0.6, alpha: 0)]
-        penHalo.locations = [0, 0.35, 1]
-        penHalo.startPoint = CGPoint(x: 0.5, y: 0.5)
-        penHalo.endPoint = CGPoint(x: 1, y: 1)
-        penHead.addSublayer(penHalo)
-        penCore.contents = SplashStar.image
-        penHead.addSublayer(penCore)
-        penHead.compositingFilter = screenBlend
-        penHead.opacity = 0
-        logo.addSublayer(penHead)
         layer.addSublayer(logo)
     }
 
-    /// Fits the splash to `bounds` (the host's own bounds) and, the first time, starts it.
-    /// Call from every layout pass: a rotation or a window resize re-fits it in place.
+    // MARK: - Layout
+
     func layout(in bounds: CGRect) {
-        guard bounds.width > 0, bounds.height > 0 else { return }
+        let local = CGRect(origin: .zero, size: bounds.size)
+        guard local.width > 0, local.height > 0 else { return }
         CATransaction.begin()
         CATransaction.setDisableActions(true)
         layer.frame = bounds
-        let local = CGRect(origin: .zero, size: bounds.size)
         sky.frame = local
-        stars.frame = local
         logo.frame = local
 
-        let artSize = art.map { CGSize(width: $0.width, height: $0.height) } ?? LaunchSplashStroke.artSize
-        let height = min(local.height * Layout.riverHeight,
-                         local.width * Layout.riverMaxWidth * artSize.height / artSize.width)
-        let size = CGSize(width: height * artSize.width / artSize.height, height: height)
-        let frame = CGRect(x: local.midX - size.width / 2, y: local.midY - size.height / 2,
-                           width: size.width, height: size.height)
-        river.frame = frame
-        drawMask.frame = river.bounds
-        restOfArt.frame = river.bounds
-        if mapSize.width > 0 {
-            let sx = size.width / mapSize.width, sy = size.height / mapSize.height
-            for slice in slices {
-                slice.layer.frame = CGRect(x: slice.box.minX * sx, y: slice.box.minY * sy,
-                                           width: slice.box.width * sx, height: slice.box.height * sy)
-            }
+        let markWidthPerHeight = Layout.triangle * 0.87 + Layout.offset + 0.16
+        let height = min(local.height * Layout.markHeight,
+                         local.width * Layout.markMaxWidth / markWidthPerHeight)
+        let side = height * Layout.triangle
+        let centre = CGPoint(x: local.midX, y: local.midY - height * 0.25)
+        for (shape, dx) in [(rear, -height * Layout.offset / 2), (front, height * Layout.offset / 2)] {
+            shape.frame = local
+            shape.path = Self.roundedPlay(centre: CGPoint(x: centre.x + dx, y: centre.y), side: side)
         }
-        sheen.frame = frame
-        sheenMask.frame = sheen.bounds
-        let bloomSize = CGSize(width: size.width * Layout.bloomSize, height: size.height * Layout.bloomSize)
-        bloom.frame = CGRect(x: local.midX - bloomSize.width / 2, y: local.midY - bloomSize.height / 2,
-                             width: bloomSize.width, height: bloomSize.height)
-        pen.frame = local
-        penTail.frame = local
-        let halo = height * Layout.penHalo, core = height * Layout.penCore
-        penHead.bounds = CGRect(x: 0, y: 0, width: halo, height: halo)
-        penHalo.frame = penHead.bounds
-        penCore.frame = CGRect(x: (halo - core) / 2, y: (halo - core) / 2, width: core, height: core)
-        if starPlaces.isEmpty { scatterStars() }
-        for (star, place) in zip(stars.sublayers ?? [], starPlaces) {
-            star.position = CGPoint(x: local.width * place.x, y: local.height * place.y)
+        let glowSide = height * Layout.glowSize
+        glow.frame = CGRect(x: centre.x - glowSide / 2, y: centre.y - glowSide / 2, width: glowSide, height: glowSide)
+
+        name.frame = local
+        if let path = Self.namePath(height: height * Layout.nameHeight) {
+            let box = path.boundingBoxOfPath
+            let top = centre.y + side / 2 + height * Layout.nameGap
+            var move = CGAffineTransform(translationX: local.midX - box.midX, y: top - box.minY)
+            name.path = path.copy(using: &move)
         }
         CATransaction.commit()
 
-        let resized = laidOutSize != .zero && laidOutSize != local.size
+        if laidOutSize == .zero { start() }
         laidOutSize = local.size
-        guard !isFinishing else { return }
-        if !hasStarted {
-            start()
-        } else if resized, !reduceMotion {
-            // The line's path and the light's are in the old size: lay them out again on the new
-            // one, keeping their clocks. A window laid out once at a provisional size and again at
-            // its own (the Mac's, a SwiftUI host's) resizes before the line has started.
-            startDrawing()
-            startSheen()
+    }
+
+    /// A play triangle with rounded corners, pointing right, top-left origin.
+    static func roundedPlay(centre: CGPoint, side: CGFloat) -> CGPath {
+        let path = CGMutablePath()
+        let x0 = centre.x - 0.29 * side
+        path.move(to: CGPoint(x: x0, y: centre.y - side / 2))
+        path.addLine(to: CGPoint(x: x0 + 0.87 * side, y: centre.y))
+        path.addLine(to: CGPoint(x: x0, y: centre.y + side / 2))
+        path.closeSubpath()
+        return path.copy(strokingWithWidth: side * 0.16, lineCap: .round, lineJoin: .round, miterLimit: 10)
+            .union(path)
+    }
+
+    /// "Streamr" as one path, `height` tall at its cap height, flipped for a top-left origin.
+    static func namePath(height: CGFloat) -> CGPath? {
+        let font = CTFontCreateWithName("AvenirNext-DemiBold" as CFString, 100, nil)
+        let scale = height / max(CTFontGetCapHeight(font), 1)
+        let text = NSAttributedString(string: "Streamr", attributes: [kCTFontAttributeName as NSAttributedString.Key: font,
+                                                                   kCTKernAttributeName as NSAttributedString.Key: 2])
+        let line = CTLineCreateWithAttributedString(text)
+        let path = CGMutablePath()
+        for run in (CTLineGetGlyphRuns(line) as? [CTRun]) ?? [] {
+            let count = CTRunGetGlyphCount(run)
+            var glyphs = [CGGlyph](repeating: 0, count: count)
+            var positions = [CGPoint](repeating: .zero, count: count)
+            CTRunGetGlyphs(run, CFRange(location: 0, length: count), &glyphs)
+            CTRunGetPositions(run, CFRange(location: 0, length: count), &positions)
+            for index in 0..<count {
+                guard let glyph = CTFontCreatePathForGlyph(font, glyphs[index], nil) else { continue }
+                let place = CGAffineTransform(scaleX: scale, y: -scale)
+                    .translatedBy(x: positions[index].x, y: positions[index].y)
+                path.addPath(glyph, transform: place)
+            }
         }
+        return path.isEmpty ? nil : path
     }
 
     // MARK: - Entrance and loop
 
-    /// Every animation here is timed from the commit that first puts the splash on
-    /// screen, not from this layout. Launch can hold the main thread between the two
-    /// (0.75 s on a cold simulator launch), and a clock started at layout had spent
-    /// half the draw before the first frame showed. The sky needs no entrance: the
-    /// launch screen already shows it, framed the same way.
     private func start() {
-        hasStarted = true
-        stars.add(after(0, fade(from: 0, to: 1, duration: Timing.starsFade)), forKey: "fade")
-
-        if reduceMotion {
-            river.add(after(Timing.drawDelay, fade(from: 0, to: 1, duration: Timing.draw / 2)), forKey: "fade")
-            bloom.add(after(Timing.drawDelay, fade(from: 0, to: 1, duration: Timing.draw / 2)), forKey: "fade")
-            return
-        }
-
-        startDrawing()
-
+        let now = layer.convertTime(CACurrentMediaTime(), from: nil)
+        startedAt = now
+        let travel = logo.bounds.height * Layout.markHeight * Layout.travel
+        enter(rear, at: now + Timing.rearDelay, from: reduceMotion ? 0 : -travel, duration: Timing.slide)
+        enter(front, at: now + Timing.frontDelay, from: reduceMotion ? 0 : -travel * 1.6, duration: Timing.slide)
+        enter(name, at: now + Timing.nameDelay, from: 0, duration: Timing.nameFade)
+        enter(glow, at: now + Timing.rearDelay, from: 0, duration: Timing.settled)
+        guard !reduceMotion else { return }
         let breath = CABasicAnimation(keyPath: "opacity")
         breath.fromValue = 1
-        breath.toValue = 0.6
-        breath.duration = Timing.bloomBreath
+        breath.toValue = 0.55
+        breath.duration = Timing.glowBreath / 2
         breath.autoreverses = true
         breath.repeatCount = .infinity
+        breath.beginTime = now + Timing.settled
         breath.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
-        bloom.add(after(Timing.drawDelay, fade(from: 0, to: 1, duration: Timing.draw)), forKey: "fade")
-        bloom.add(after(Timing.drawDelay + Timing.draw, breath), forKey: "breath")
-
-        let drift = CABasicAnimation(keyPath: "transform.scale")
-        drift.fromValue = 1
-        drift.toValue = Layout.skyDriftScale
-        drift.duration = Timing.skyDrift
-        drift.fillMode = .forwards
-        drift.isRemovedOnCompletion = false
-        sky.add(after(0, drift), forKey: "drift")
-
-        startSheen()
-        for star in stars.sublayers ?? [] { SplashStar.addTwinkle(to: star) }
+        breath.isRemovedOnCompletion = false
+        glow.add(breath, forKey: "breath")
     }
 
-    /// The line comes in from beyond the left edge, level with the R's top stroke, meets its tip and
-    /// draws the R along its ribbon, uncovering the art just behind its head.
-    ///
-    /// Called again after a resize: everything is laid out for the new size and keeps the clock the
-    /// first commit stamped on it, so a line part way through carries on from where it is.
-    private func startDrawing() {
-        let stamped = penHead.animation(forKey: "move")?.beginTime ?? 0
-        func timed(_ delay: CFTimeInterval, _ animation: CAAnimation) -> CAAnimation {
-            let group = after(delay, animation)
-            if stamped > 0 { group.beginTime = stamped }
-            return group
+    /// Fades a part in at `time`, sliding it `from` points to its place.
+    private func enter(_ part: CALayer, at time: CFTimeInterval, from dx: CGFloat, duration: CFTimeInterval) {
+        part.opacity = 1
+        let fadeIn = fade(from: 0, to: 1, duration: duration * 0.7)
+        var animations: [CAAnimation] = [fadeIn]
+        if dx != 0 {
+            let slide = CABasicAnimation(keyPath: "transform.translation.x")
+            slide.fromValue = dx
+            slide.toValue = 0
+            slide.duration = duration
+            slide.timingFunction = CAMediaTimingFunction(controlPoints: 0.2, 0.8, 0.3, 1)
+            animations.append(slide)
         }
-        let size = river.bounds.size
-        let origin = river.frame.origin
-        let (line, _) = LaunchSplashStroke.polyline(LaunchSplashStroke.line, in: size)
-        let feather = line.length * Layout.feather
-
-        // The pen's path, on screen: in from beyond the left edge, then the line.
-        var penLine = LaunchSplashStroke.Polyline()
-        let tip = CGPoint(x: origin.x + line.points[0].x, y: origin.y + line.points[0].y)
-        penLine.append(CGPoint(x: -size.height * Layout.penTail, y: tip.y))
-        for point in line.points { penLine.append(CGPoint(x: origin.x + point.x, y: origin.y + point.y)) }
-        let entry = penLine.lengths[1]
-        // No implicit animation: after a resize the line takes its new size at once, under the clock.
-        CATransaction.begin()
-        CATransaction.setDisableActions(true)
-        for trail in [penGlow, pen, penTail] {
-            trail.path = penLine.path()
-            trail.lineWidth = size.height * (trail === penGlow ? Layout.penGlow : Layout.penWidth)
-        }
-        CATransaction.commit()
-        let trail = size.height * Layout.penTrail
-        let tail = size.height * Layout.penTail
-
-        // One clock for all of it: the distance the head has travelled at each sample. The entry slows
-        // evenly from its own speed to the writing speed; the writing follows its curve from there. On a
-        // narrow screen the way in is short for its time, so it starts later rather than ever run back.
-        let writing = line.length / CGFloat(Timing.write)
-        let entryTime = min(CGFloat(Timing.entry), 2 * entry / writing)
-        let entryStart = CGFloat(Timing.entry) - entryTime
-        let streak = 2 * entry / entryTime - writing
-        func distance(at time: CFTimeInterval) -> CGFloat {
-            guard time >= Timing.entry else {
-                let t = max(0, CGFloat(time) - entryStart)
-                return streak * t - (streak - writing) / (2 * entryTime) * t * t
-            }
-            return entry + CGFloat(Self.bezier((time - Timing.entry) / Timing.write, Timing.writeCurve)) * line.length
-        }
-        let count = Timing.samples
-        var times: [NSNumber] = []
-        var shown = Array(repeating: [NSNumber](), count: slices.count)
-        var penStarts: [NSNumber] = [], tailStarts: [NSNumber] = [], penEnds: [NSNumber] = []
-        var heads: [CGPoint] = [], penAlphas: [NSNumber] = []
-        for sample in 0...count {
-            let t = Double(sample) / Double(count)
-            times.append(NSNumber(value: t))
-            let travelled = distance(at: t * Timing.draw)
-            let alongR = travelled - entry
-            for (index, slice) in slices.enumerated() {
-                shown[index].append(NSNumber(value: Double(Self.unit((alongR - slice.arrival * line.length) / feather))))
-            }
-            penEnds.append(NSNumber(value: Double(travelled / penLine.length)))
-            penStarts.append(NSNumber(value: Double(max(0, travelled - trail) / penLine.length)))
-            tailStarts.append(NSNumber(value: Double(max(0, travelled - tail) / penLine.length)))
-            heads.append(penLine.point(at: travelled))
-            let comingIn = t * Timing.draw / Timing.penIn
-            let goingOut = (line.length - alongR) / (line.length * Layout.penDissolve)
-            penAlphas.append(NSNumber(value: Double(Self.unit(min(CGFloat(comingIn), goingOut)))))
-        }
-
-        func keyed(_ keyPath: String, _ values: [Any]) -> CAKeyframeAnimation {
-            let animation = CAKeyframeAnimation(keyPath: keyPath)
-            animation.values = values
-            animation.keyTimes = times
-            animation.duration = Timing.draw
-            animation.fillMode = .both
-            animation.isRemovedOnCompletion = false
-            return animation
-        }
-        for (slice, values) in zip(slices, shown) {
-            slice.layer.add(timed(Timing.drawDelay, keyed("opacity", values)), forKey: "draw")
-        }
-        for (trail, starts) in [(penGlow, penStarts), (pen, penStarts), (penTail, tailStarts)] {
-            trail.add(timed(Timing.drawDelay, keyed("strokeEnd", penEnds)), forKey: "end")
-            trail.add(timed(Timing.drawDelay, keyed("strokeStart", starts)), forKey: "start")
-        }
-        penHead.add(timed(Timing.drawDelay, keyed("position", heads)), forKey: "move")
-
-        // The line shows as it comes in and dissolves into the tail as the rest of the art arrives.
-        for layer in [penGlow, pen, penTail, penHead] {
-            layer.add(timed(Timing.drawDelay, keyed("opacity", penAlphas)), forKey: "shown")
-        }
-        let rest = fade(from: 0, to: 1, duration: Timing.rest)
-        rest.fillMode = .both
-        rest.isRemovedOnCompletion = false
-        restOfArt.add(timed(Timing.drawDelay + Timing.draw * 0.8, rest), forKey: "rest")
-    }
-
-    /// `animation`, starting `delay` seconds after the commit that carries it: a group
-    /// with no begin time is stamped with its commit's time, and its child is offset in it.
-    ///
-    /// A looping child gets a long finite group, never `.infinity`: a group of infinite
-    /// duration holds its child on its first frame, so the light never ran and the bloom
-    /// never breathed (measured from presentation values on macOS 26).
-    private func after(_ delay: CFTimeInterval, _ animation: CAAnimation) -> CAAnimation {
-        animation.beginTime = delay
         let group = CAAnimationGroup()
-        group.animations = [animation]
-        group.duration = animation.repeatCount == .infinity ? 86_400 : delay + animation.duration
-        group.fillMode = animation.fillMode
-        group.isRemovedOnCompletion = animation.isRemovedOnCompletion
-        return group
-    }
-
-    /// The light that runs down the R, again and again, while Home loads. Called again after a resize:
-    /// its path is laid out for the new size and keeps the clock the first commit stamped on it.
-    private func startSheen() {
-        let stamped = sheenBand.animation(forKey: "run")?.beginTime ?? 0
-        let size = sheen.bounds.size
-        guard size.height > 0 else { return }
-        // Down the R and leaning right, the way it flows; the band lies across that line.
-        let lean = CGVector(dx: size.width * Layout.flowLean, dy: size.height)
-        let length = (lean.dx * lean.dx + lean.dy * lean.dy).squareRoot()
-        let along = CGVector(dx: lean.dx / length, dy: lean.dy / length)
-        let band = size.height * Layout.sheenBand
-        let span = abs(size.width * along.dx) + abs(size.height * along.dy)
-        let reach = (span + band) / 2
-        let center = CGPoint(x: size.width / 2, y: size.height / 2)
-        let from = CGPoint(x: center.x - along.dx * reach, y: center.y - along.dy * reach)
-        let to = CGPoint(x: center.x + along.dx * reach, y: center.y + along.dy * reach)
-
-        CATransaction.begin()
-        CATransaction.setDisableActions(true)
-        sheenBand.bounds = CGRect(x: 0, y: 0, width: size.width * 2, height: band)
-        sheenBand.setAffineTransform(CGAffineTransform(rotationAngle: -atan2(along.dx, along.dy)))
-        sheenBand.position = from
-        sheen.opacity = 1
-        CATransaction.commit()
-
-        let run = CABasicAnimation(keyPath: "position")
-        run.fromValue = from
-        run.toValue = to
-        run.duration = Timing.sheenTrip
-        run.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
-        let loop = CAAnimationGroup()
-        loop.animations = [run]
-        loop.duration = Timing.sheenTrip + Timing.sheenRest
-        loop.repeatCount = .infinity
-        let group = after(Timing.sheenDelay, loop)
-        if stamped > 0 { group.beginTime = stamped }
-        sheenBand.add(group, forKey: "run")
-    }
-
-    private func scatterStars() {
-        let image = SplashStar.image
-        for _ in 0..<Layout.starCount {
-            // Two samples averaged: gathered around the R, thinning toward the edges.
-            let x = (CGFloat.random(in: 0...1) + CGFloat.random(in: 0...1)) / 2
-            let y = (CGFloat.random(in: 0...1) + CGFloat.random(in: 0...1)) / 2
-            let size = CGFloat.random(in: 0...1) < 0.15 ? CGFloat.random(in: 12...17) : CGFloat.random(in: 5...10)
-            let star = CALayer()
-            star.contents = image
-            star.compositingFilter = screenBlend
-            star.bounds = CGRect(x: 0, y: 0, width: size, height: size)
-            star.opacity = 0.6
-            stars.addSublayer(star)
-            starPlaces.append(CGPoint(x: 0.05 + x * 0.9, y: 0.05 + y * 0.9))
-        }
+        group.animations = animations
+        group.duration = duration
+        group.beginTime = time
+        group.fillMode = .backwards
+        part.add(group, forKey: "enter")
     }
 
     // MARK: - Arrival map
@@ -566,37 +311,16 @@ final class LaunchSplashAnimation {
         return (CGSize(width: width, height: height), result)
     }
 
-    /// The point on a cubic timing curve from (0,0) to (1,1) through `c` at time `t`.
-    private static func bezier(_ t: Double, _ c: (x1: Double, y1: Double, x2: Double, y2: Double)) -> Double {
-        func coordinate(_ s: Double, _ a: Double, _ b: Double) -> Double {
-            let u = 1 - s
-            return 3 * u * u * s * a + 3 * u * s * s * b + s * s * s
-        }
-        var low = 0.0, high = 1.0
-        for _ in 0..<40 {
-            let mid = (low + high) / 2
-            if coordinate(mid, c.x1, c.x2) < t { low = mid } else { high = mid }
-        }
-        return coordinate((low + high) / 2, c.y1, c.y2)
-    }
-
-    private static func unit(_ value: CGFloat) -> CGFloat { min(max(value, 0), 1) }
-
     // MARK: - Exit
 
-    /// Plays the exit, then calls `completion`. A line still drawing finishes first, so the R is
-    /// whole when it zooms away; that is at most the draw's own length, and only on a launch that was
-    /// ready that fast. A finish before the line has come in (signed out, a profile to choose) leaves
-    /// at once: there is nothing on screen yet but the launch screen's sky.
+    /// Plays the exit, then calls `completion`. A mark still sliding in settles first, so it is whole
+    /// when it zooms away; that is at most the entrance's own length, and only on a launch that was ready
+    /// that fast.
     func finish(completion: @escaping () -> Void) {
         guard !isFinishing else { return }
         isFinishing = true
         let now = layer.convertTime(CACurrentMediaTime(), from: nil)
-        var begin = now
-        if !reduceMotion, let stamped = penHead.animation(forKey: "move")?.beginTime, stamped > 0,
-           now >= stamped + Timing.drawDelay {
-            begin = max(now, stamped + Timing.drawDelay + Timing.draw)
-        }
+        let begin = max(now, (startedAt ?? now) + (reduceMotion ? 0 : Timing.settled))
         CATransaction.begin()
         CATransaction.setCompletionBlock(completion)
         if !reduceMotion {

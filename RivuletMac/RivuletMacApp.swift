@@ -62,7 +62,7 @@ struct RivuletMacApp: App {
     }
 
     var body: some Scene {
-        Window("Rivulet", id: "main") {
+        Window("Streamr", id: "main") {
             MacRootView(splashGone: splashGone)
                 .environmentObject(plex)
                 .environmentObject(plex.browse)

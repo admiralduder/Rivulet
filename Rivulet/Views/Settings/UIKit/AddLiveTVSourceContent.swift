@@ -197,7 +197,7 @@ extension SettingsContent {
                       placeholder: "Required", keyboard: .URL, contentType: .URL,
                       value: { draft.m3uURL }, set: { draft.m3uURL = $0; draft.status = .idle }),
             EntryStep(id: "epgURLField", title: "Guide URL",
-                      message: "If your provider gave you a guide link (XMLTV), enter it. Otherwise leave this empty: Rivulet uses the guide the playlist names, if it has one.",
+                      message: "If your provider gave you a guide link (XMLTV), enter it. Otherwise leave this empty: Streamr uses the guide the playlist names, if it has one.",
                       keyboard: .URL, contentType: .URL,
                       value: { draft.epgURL }, set: { draft.epgURL = $0; draft.status = .idle }),
             nameStep(draft, fallback: LiveTVSourceConnector.defaultPlaylistName)

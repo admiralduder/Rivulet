@@ -13,7 +13,7 @@ enum MacChangelog {
             "Your Plex Watchlist has its own page in the sidebar",
             "New Theme Music setting in Settings > Home plays a show's theme on its details",
             "## Fixes",
-            "Launched away from home, Rivulet no longer waits on your home Plex address",
+            "Launched away from home, Streamr no longer waits on your home Plex address",
         ]),
         ("1.4.1 (143)", [
             "## Fixes",
@@ -21,7 +21,7 @@ enum MacChangelog {
         ]),
         ("1.4.1 (142)", [
             "Download movies and episodes to watch offline, under Downloads in the sidebar",
-            "Rivulet is available in Simplified and Traditional Chinese",
+            "Streamr is available in Simplified and Traditional Chinese",
             "German covers the newest screens and settings. @DennisR-git",
             "The Dolby Vision setting's HDR10 option now affects only Profile 7 titles",
             "Updated AetherEngine to 7.83.0",
@@ -58,7 +58,7 @@ enum MacChangelog {
             "Turning subtitles off in the player returns to your Foreign Audio setting",
         ]),
         ("1.4.0 (137)", [
-            "A few new surprises are hiding in Rivulet",
+            "A few new surprises are hiding in Streamr",
         ]),
         ("1.4.0 (135)", [
             "Music for your Plex, Jellyfin and Emby libraries, with media keys",
@@ -93,12 +93,12 @@ enum MacChangelog {
             "New: Stereo with Subwoofer in Settings > Playback, for 2.1 speakers",
             "New: Leave a Tip, in Settings > General",
             "Show posters show how many episodes you haven't watched",
-            "A new launch animation draws the Rivulet R",
-            "When a file won't play, Rivulet switches to a server stream or says why",
+            "A new launch animation draws the Streamr R",
+            "When a file won't play, Streamr switches to a server stream or says why",
             "Plex servers on your home network play when your internet is down",
             "Dolby Vision stays on when your preferred audio track isn't the first one. @andreiborisov",
             "What's On no longer freezes on large guides, and shows every channel",
-            "Rivulet no longer asks for keychain access over and over",
+            "Streamr no longer asks for keychain access over and over",
             "Updated AetherEngine to 7.69.0",
         ]),
         ("1.3.1 (129)", [
@@ -138,7 +138,7 @@ enum MacChangelog {
             "French is available, and German covers more of the app. @JoschaP",
         ]),
         ("1.0.0 (1)", [
-            "Rivulet now has a native Mac app",
+            "Streamr now has a native Mac app",
             "Plex, Jellyfin and Emby in one place, with Continue Watching merged across servers",
             "Home, libraries, search, playlists and favorites, with right-click menus on every title",
             "Live TV with a guide and What's On, from Plex, Dispatcharr, Tvheadend, Threadfin, Xtream Codes or any M3U playlist",

@@ -2694,36 +2694,36 @@
         }
       }
     },
-    "Rivulet is free and open source. A tip helps keep it going." : {
+    "Streamr is free and open source. A tip helps keep it going." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet ist kostenlos und Open Source. Ein Trinkgeld hilft, es am Leben zu halten."
+            "value" : "Streamr ist kostenlos und Open Source. Ein Trinkgeld hilft, es am Leben zu halten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Rivulet είναι δωρεάν και ανοιχτού κώδικα. Ένα φιλοδώρημα το βοηθά να συνεχίσει."
+            "value" : "Το Streamr είναι δωρεάν και ανοιχτού κώδικα. Ένα φιλοδώρημα το βοηθά να συνεχίσει."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet est gratuit et open source. Un pourboire l’aide à continuer."
+            "value" : "Streamr est gratuit et open source. Un pourboire l’aide à continuer."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免费且开源。打赏有助于它持续发展。"
+            "value" : "Streamr 免费且开源。打赏有助于它持续发展。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 免費且開源。打賞有助於它持續發展。"
+            "value" : "Streamr 免費且開源。打賞有助於它持續發展。"
           }
         }
       }
@@ -4355,36 +4355,36 @@
         }
       }
     },
-    "Your tip helps keep Rivulet going." : {
+    "Your tip helps keep Streamr going." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dein Trinkgeld hilft, Rivulet am Leben zu halten."
+            "value" : "Dein Trinkgeld hilft, Streamr am Leben zu halten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το φιλοδώρημά σου βοηθά το Rivulet να συνεχίσει."
+            "value" : "Το φιλοδώρημά σου βοηθά το Streamr να συνεχίσει."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Votre pourboire aide Rivulet à continuer."
+            "value" : "Votre pourboire aide Streamr à continuer."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的打赏能帮助 Rivulet 持续更新。"
+            "value" : "你的打赏能帮助 Streamr 持续更新。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的打賞能幫助 Rivulet 持續更新。"
+            "value" : "你的打賞能幫助 Streamr 持續更新。"
           }
         }
       }
@@ -21471,36 +21471,36 @@
         }
       }
     },
-    "Rivulet" : {
+    "Streamr" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet"
+            "value" : "Streamr"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet"
+            "value" : "Streamr"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet"
+            "value" : "Streamr"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet"
+            "value" : "Streamr"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet"
+            "value" : "Streamr"
           }
         }
       }
@@ -21549,36 +21549,36 @@
         }
       }
     },
-    "Rivulet needs %@ Server %lld.%lld.%lld or newer." : {
+    "Streamr needs %@ Server %lld.%lld.%lld or newer." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet benötigt %1$@-Server %2$lld.%3$lld.%4$lld oder neuer."
+            "value" : "Streamr benötigt %1$@-Server %2$lld.%3$lld.%4$lld oder neuer."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Rivulet needs %1$@ Server %2$lld.%3$lld.%4$lld or newer."
+            "value" : "Streamr needs %1$@ Server %2$lld.%3$lld.%4$lld or newer."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet nécessite %1$@ Server %2$lld.%3$lld.%4$lld ou ultérieur."
+            "value" : "Streamr nécessite %1$@ Server %2$lld.%3$lld.%4$lld ou ultérieur."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 需要 %1$@ 服务器 %2$lld.%3$lld.%4$lld 或更高版本。"
+            "value" : "Streamr 需要 %1$@ 服务器 %2$lld.%3$lld.%4$lld 或更高版本。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rivulet 需要 %1$@ 伺服器 %2$lld.%3$lld.%4$lld 或更新版本。"
+            "value" : "Streamr 需要 %1$@ 伺服器 %2$lld.%3$lld.%4$lld 或更新版本。"
           }
         }
       }
@@ -24989,36 +24989,36 @@
         }
       }
     },
-    "That server refused Rivulet." : {
+    "That server refused Streamr." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Server hat Rivulet abgewiesen."
+            "value" : "Der Server hat Streamr abgewiesen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής απέρριψε το Rivulet."
+            "value" : "Ο διακομιστής απέρριψε το Streamr."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce serveur a refusé Rivulet."
+            "value" : "Ce serveur a refusé Streamr."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "该服务器拒绝了 Rivulet。"
+            "value" : "该服务器拒绝了 Streamr。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "該伺服器拒絕了 Rivulet。"
+            "value" : "該伺服器拒絕了 Streamr。"
           }
         }
       }
@@ -25391,36 +25391,36 @@
         }
       }
     },
-    "The server address from your provider, with its port. You can also paste a get.php link: Rivulet fills in the username and password from it." : {
+    "The server address from your provider, with its port. You can also paste a get.php link: Streamr fills in the username and password from it." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Serveradresse deines Anbieters mit Port. Du kannst auch einen get.php-Link einfügen: Rivulet übernimmt daraus Benutzername und Passwort."
+            "value" : "Die Serveradresse deines Anbieters mit Port. Du kannst auch einen get.php-Link einfügen: Streamr übernimmt daraus Benutzername und Passwort."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η διεύθυνση και η θύρα του διακομιστή του παρόχου. Μπορείς να επικολλήσεις και σύνδεσμο get.php: το Rivulet συμπληρώνει τα στοιχεία σύνδεσης από αυτόν."
+            "value" : "Η διεύθυνση και η θύρα του διακομιστή του παρόχου. Μπορείς να επικολλήσεις και σύνδεσμο get.php: το Streamr συμπληρώνει τα στοιχεία σύνδεσης από αυτόν."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’adresse du serveur de votre fournisseur, avec son port. Vous pouvez aussi coller un lien get.php : Rivulet en extrait le nom d’utilisateur et le mot de passe."
+            "value" : "L’adresse du serveur de votre fournisseur, avec son port. Vous pouvez aussi coller un lien get.php : Streamr en extrait le nom d’utilisateur et le mot de passe."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "提供商给你的服务器地址，包含端口。你也可以粘贴 get.php 链接：Rivulet 会从中填入用户名和密码。"
+            "value" : "提供商给你的服务器地址，包含端口。你也可以粘贴 get.php 链接：Streamr 会从中填入用户名和密码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "供應商提供的伺服器位址，包含連接埠。你也可以貼上 get.php 連結：Rivulet 會從中填入使用者名稱和密碼。"
+            "value" : "供應商提供的伺服器位址，包含連接埠。你也可以貼上 get.php 連結：Streamr 會從中填入使用者名稱和密碼。"
           }
         }
       }
@@ -25725,36 +25725,36 @@
         }
       }
     },
-    "The server sent a response Rivulet couldn't read" : {
+    "The server sent a response Streamr couldn't read" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Server hat eine Antwort gesendet, die Rivulet nicht lesen konnte"
+            "value" : "Der Server hat eine Antwort gesendet, die Streamr nicht lesen konnte"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο διακομιστής έστειλε μια απάντηση που το Rivulet δεν μπόρεσε να διαβάσει"
+            "value" : "Ο διακομιστής έστειλε μια απάντηση που το Streamr δεν μπόρεσε να διαβάσει"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le serveur a envoyé une réponse que Rivulet n’a pas pu lire"
+            "value" : "Le serveur a envoyé une réponse que Streamr n’a pas pu lire"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "服务器返回了 Rivulet 无法读取的响应"
+            "value" : "服务器返回了 Streamr 无法读取的响应"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "伺服器傳回了 Rivulet 無法讀取的回應"
+            "value" : "伺服器傳回了 Streamr 無法讀取的回應"
           }
         }
       }
@@ -26229,36 +26229,36 @@
         }
       }
     },
-    "This server runs Jellyfin %@. Rivulet needs %lld.%lld or newer." : {
+    "This server runs Jellyfin %@. Streamr needs %lld.%lld or newer." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf diesem Server läuft Jellyfin %@. Rivulet benötigt %lld.%lld oder neuer."
+            "value" : "Auf diesem Server läuft Jellyfin %@. Streamr benötigt %lld.%lld oder neuer."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "This server runs Jellyfin %1$@. Rivulet needs %2$lld.%3$lld or newer."
+            "value" : "This server runs Jellyfin %1$@. Streamr needs %2$lld.%3$lld or newer."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce serveur exécute Jellyfin %1$@. Rivulet nécessite %2$lld.%3$lld ou ultérieur."
+            "value" : "Ce serveur exécute Jellyfin %1$@. Streamr nécessite %2$lld.%3$lld ou ultérieur."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此服务器运行的是 Jellyfin %1$@。Rivulet 需要 %2$lld.%3$lld 或更高版本。"
+            "value" : "此服务器运行的是 Jellyfin %1$@。Streamr 需要 %2$lld.%3$lld 或更高版本。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此伺服器執行的是 Jellyfin %1$@。Rivulet 需要 %2$lld.%3$lld 或更新版本。"
+            "value" : "此伺服器執行的是 Jellyfin %1$@。Streamr 需要 %2$lld.%3$lld 或更新版本。"
           }
         }
       }
@@ -27197,36 +27197,36 @@
         }
       }
     },
-    "Tvheadend didn't give Rivulet a stream for this user. Check its streaming rights, or update Tvheadend." : {
+    "Tvheadend didn't give Streamr a stream for this user. Check its streaming rights, or update Tvheadend." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend hat Rivulet für diesen Benutzer keinen Stream geliefert. Prüfe seine Streaming-Rechte oder aktualisiere Tvheadend."
+            "value" : "Tvheadend hat Streamr für diesen Benutzer keinen Stream geliefert. Prüfe seine Streaming-Rechte oder aktualisiere Tvheadend."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το Tvheadend δεν έδωσε ροή στο Rivulet για αυτόν τον χρήστη. Έλεγξε τα δικαιώματα μετάδοσης ή ενημέρωσε το Tvheadend."
+            "value" : "Το Tvheadend δεν έδωσε ροή στο Streamr για αυτόν τον χρήστη. Έλεγξε τα δικαιώματα μετάδοσης ή ενημέρωσε το Tvheadend."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend n’a pas fourni de flux à Rivulet pour cet utilisateur. Vérifiez ses droits de streaming, ou mettez Tvheadend à jour."
+            "value" : "Tvheadend n’a pas fourni de flux à Streamr pour cet utilisateur. Vérifiez ses droits de streaming, ou mettez Tvheadend à jour."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend 没有为该用户向 Rivulet 提供流。请检查其串流权限，或更新 Tvheadend。"
+            "value" : "Tvheadend 没有为该用户向 Streamr 提供流。请检查其串流权限，或更新 Tvheadend。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvheadend 沒有為該使用者向 Rivulet 提供串流。請檢查其串流權限，或更新 Tvheadend。"
+            "value" : "Tvheadend 沒有為該使用者向 Streamr 提供串流。請檢查其串流權限，或更新 Tvheadend。"
           }
         }
       }

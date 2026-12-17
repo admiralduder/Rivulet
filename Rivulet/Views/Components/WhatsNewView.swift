@@ -158,7 +158,7 @@ struct WhatsNewView: View {
         ("1.4.1 (144)", [
             "New Theme Music setting in Appearance plays a show's theme song on its details",
             "## Fixes",
-            "Launched away from home, Rivulet no longer waits on your home Plex address",
+            "Launched away from home, Streamr no longer waits on your home Plex address",
         ]),
         ("1.4.1 (143)", [
             "## Fixes",
@@ -167,9 +167,9 @@ struct WhatsNewView: View {
             "Fixed brief freezes on Home and in the Live TV guide",
         ]),
         ("1.4.1 (142)", [
-            "Each Apple TV user opens Rivulet in the Plex profile they used last",
+            "Each Apple TV user opens Streamr in the Plex profile they used last",
             "Hide the controls at start, or turn off the Pause Screen. @askthedads @baumerdev",
-            "Rivulet is available in Simplified and Traditional Chinese",
+            "Streamr is available in Simplified and Traditional Chinese",
             "German covers the newest screens and settings. @DennisR-git",
             "The Dolby Vision setting's HDR10 option now affects only Profile 7 titles",
             "New App Icon setting in Appearance, with new icons by @tresby",
@@ -218,10 +218,10 @@ struct WhatsNewView: View {
             "Home tiles no longer open or delete a different title than the one shown",
             "The Home hero no longer shows titles you have deleted or finished",
             "Turning subtitles off in the player returns to your Foreign Audio setting",
-            "Top Shelf updates when you leave Rivulet with the player still open",
+            "Top Shelf updates when you leave Streamr with the player still open",
         ]),
         ("1.4.0 (137)", [
-            "A few new surprises are hiding in Rivulet",
+            "A few new surprises are hiding in Streamr",
             "## Fixes",
             "Discover offers Play for titles on any of your signed-in servers",
             "Chapter thumbnails in the player no longer stay blank",
@@ -287,7 +287,7 @@ struct WhatsNewView: View {
             "Updated AetherEngine to 7.69.0",
             "## Fixes",
             "Smoother scrolling on Home, libraries and detail pages. @danieldjupvik",
-            "When a file won't play, Rivulet switches to a server stream or shows a popup saying why",
+            "When a file won't play, Streamr switches to a server stream or shows a popup saying why",
             "Plex servers on your home network play when your internet is down",
             "Jellyfin and Emby show a score on detail pages and their cast in Insights. @DennisR-git",
             "Dolby Vision stays on when your preferred audio track isn't the first one. @andreiborisov",
@@ -318,7 +318,7 @@ struct WhatsNewView: View {
         ]),
         ("1.3.0 (126)", [
             "New pause screen with the title's art and details. @priyanshuppal",
-            "New launch screen: Rivulet's R pours in and zooms into Home. @priyanshuppal",
+            "New launch screen: Streamr's R pours in and zooms into Home. @priyanshuppal",
             "Badges match the Apple TV app, now on show pages too. @DennisR-git @danieldjupvik",
             "Season tiles show the show's poster and open the show",
             "Folder-only libraries can switch to a sorted title grid",
@@ -361,7 +361,7 @@ struct WhatsNewView: View {
             "Other small changes and fixes",
         ]),
         ("1.2.0 (122)", [
-            "> I removed Dolby Vision FEL and Height Speakers because of licensing uncertainty. Profile 7 now plays as 8.1 on a Dolby Vision TV, and TrueHD and DTS-HD play as lossless 7.1. Sorry if this is what brought you to Rivulet.",
+            "> I removed Dolby Vision FEL and Height Speakers because of licensing uncertainty. Profile 7 now plays as 8.1 on a Dolby Vision TV, and TrueHD and DTS-HD play as lossless 7.1. Sorry if this is what brought you to Streamr.",
         ]),
         ("1.2.0 (121)", [
             "> Thanks for the bugs, support, and PRs! I'm on vacation this week, so these are tested on a simulator but not a real Apple TV.",
@@ -383,9 +383,9 @@ struct WhatsNewView: View {
             "Music's Now Playing remembers lyrics and opens when you return mid-song.",
             "Subtitle tracks list language first and stay set on autoplayed episodes.",
             "Your Watchlist now finds titles on your account's other Plex servers.",
-            "At home, Rivulet now prefers your Plex server's local connection.",
+            "At home, Streamr now prefers your Plex server's local connection.",
             "Change audio and subtitle tracks from Control Center on iPhone and iPad.",
-            "Rivulet now follows the Apple TV's caption and Audio Description settings.",
+            "Streamr now follows the Apple TV's caption and Audio Description settings.",
         ]),
         ("1.1.1 (119)", [
             "Subtitle and audio language settings are now saved for each Plex profile.",
@@ -511,7 +511,7 @@ struct WhatsNewView: View {
             "Added audio and subtitle language options to Settings.",
             "Switch Plex servers in Settings without signing out.",
             "New welcome screen.",
-            "If you only use Live TV, Rivulet opens straight to it.",
+            "If you only use Live TV, Streamr opens straight to it.",
             "Added Xtream Codes sources to Live TV.",
             "Added Enhance Dialogue levels to the audio menu.",
             "Height channels for object-based soundtracks, in Settings under Playback.",
@@ -812,7 +812,7 @@ struct WhatsNewView: View {
         ("1.0.3 (65)", [
             "Updated AetherEngine to 5.0.5. Fixes duplicate subtitles after rewinding, subtitle timing during fast skipping, and playback resuming on its own when skipping while paused",
             "The changelog in Settings now shows the full release history",
-            "Security improvements for Rivulet's online features",
+            "Security improvements for Streamr's online features",
         ]),
         ("1.0.3 (64)", [
             "Continue Watching now stays up to date after you finish watching and when you return to the app",
@@ -820,7 +820,7 @@ struct WhatsNewView: View {
         ]),
         ("1.0.3 (63)", [
             "Fixed duplicate subtitle lines stacking up after rewinding",
-            "Rivulet now remembers your audio and subtitle choices, including forced subtitles, and applies them to the next thing you watch",
+            "Streamr now remembers your audio and subtitle choices, including forced subtitles, and applies them to the next thing you watch",
             "Removed the audio and subtitle language settings. The player now learns your preference from what you pick",
             "You can now swipe through the Home carousel",
             "The ambient glow on Home now follows the featured artwork",

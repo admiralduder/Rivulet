@@ -75,7 +75,7 @@ struct MacGeneralSettingsView: View {
                 Text("About")
             } footer: {
                 if !tips.isEmpty {
-                    Text("Rivulet is free and open source. A one-time tip helps keep it going.")
+                    Text("Streamr is free and open source. A one-time tip helps keep it going.")
                 }
             }
         }
@@ -107,7 +107,7 @@ struct MacGeneralSettingsView: View {
         .alert("Thank You", isPresented: $thanked) {
             Button("OK") {}
         } message: {
-            Text("Your tip helps keep Rivulet going.")
+            Text("Your tip helps keep Streamr going.")
         }
     }
 
@@ -147,7 +147,7 @@ private struct MacLicensesSheet: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("Rivulet") {
+                Section("Streamr") {
                     Text(OpenSourceLicenses.appLicense).font(.footnote).foregroundStyle(.secondary)
                 }
                 Section("Open Source Software") {

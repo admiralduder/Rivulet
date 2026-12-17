@@ -479,7 +479,7 @@ final class DownloadCenter: ObservableObject {
             if status == 404 { forgetConversion(id) }
             if let reason = DownloadRules.failureReason(httpStatus: status, kind: .plex) { fail(id, reason) } else { set(id, .waitingForServer) }
         } catch PlexAPIError.parsingError {
-            fail(id, String(localized: "The server sent a response Rivulet couldn't read"))
+            fail(id, String(localized: "The server sent a response Streamr couldn't read"))
         } catch {
             set(id, .waitingForServer)
         }
