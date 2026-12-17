@@ -59,7 +59,7 @@ final class SpeechModelStore: ObservableObject {
 
     /// A copy re-signed on a free Apple ID has no App Group, and `AssetPackManager` crashes without one.
     nonisolated private static let hasAssetPacks =
-        FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: "group.com.bain.Rivulet") != nil
+        FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: "group.com.phongzie.streamr") != nil
 
     /// Memoized once found: `AssetPackManager.url(for:)` is a synchronous XPC
     /// call that can block for seconds when cold. A miss is not kept, so a pack

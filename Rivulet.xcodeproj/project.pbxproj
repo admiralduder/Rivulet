@@ -623,7 +623,7 @@
 		A70B44442F05AF3200DEF5ED /* Debug configuration for PBXNativeTarget "TopShelfExtension" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEVELOPMENT_TEAM = 5X7HBTKPU9;
@@ -654,7 +654,7 @@
 		A70B44452F05AF3200DEF5ED /* Release configuration for PBXNativeTarget "TopShelfExtension" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEVELOPMENT_TEAM = 5X7HBTKPU9;
@@ -689,7 +689,7 @@
 				APPATTEST_ENVIRONMENT = development;
 				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEAD_CODE_STRIPPING = YES;
@@ -748,7 +748,7 @@
 				APPATTEST_ENVIRONMENT = production;
 				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEAD_CODE_STRIPPING = YES;
@@ -1052,7 +1052,7 @@
 		C400000C000000000000000C /* Debug configuration for PBXNativeTarget "AssetPackExtension" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEVELOPMENT_TEAM = 5X7HBTKPU9;
@@ -1081,7 +1081,7 @@
 		C400000D000000000000000D /* Release configuration for PBXNativeTarget "AssetPackExtension" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = Signing/PersonalTeam.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Signing/Streamr.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 93;
 				DEVELOPMENT_TEAM = 5X7HBTKPU9;

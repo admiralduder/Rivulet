@@ -9,7 +9,7 @@
 	</array>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.bain.Rivulet</string>
+		<string>group.com.phongzie.streamr</string>
 	</array>
 	<!-- App Attest. Proves to our Workers that a request comes from the genuine
 	     app on genuine Apple hardware. "development" talks to Apple's dev
